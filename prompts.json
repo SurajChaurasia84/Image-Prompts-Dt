@@ -1,0 +1,51 @@
+[
+  {
+    "docId": "1",
+    "title": "Rooftop Sharara Candid",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/1.jpeg",
+    "prompt": "Create image Ultra-realistic candid portrait of a young South Asian woman on an urban rooftop at blue hour, with a dreamy dusky sky, distant buildings, railings and mobile-tower silhouettes. Her head is slightly tilted back and turned sideways, eyes softly closed, relaxed smile, both arms raised as she sweeps back her long, curly dark hair. She wears a red traditional sharara-style dress with delicate texture, flowing details, a sheer red dupatta, red bangles on her right hand, small bindi and long statement earrings. Preserve exact natural facial features, skin tone and realistic skin texture, with soft blush and glossy lips. Direct flash, dark atmospheric background, subtle motion blur in hands and hair, mild grain, early-2000s digital-camera aesthetic. Vertical 5:7. photorealistic, cinematic, natural pose, realistic fabric, no beauty filter, no over-smoothing, no distorted hands or extra fingers."
+  },
+  {
+    "docId": "2",
+    "title": "Dark Studio DP Blindfold",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/2.jpeg",
+    "prompt": "Transform my uploaded photo into this exact DP composition. Keep the circular red background, black outer background, same messy black hairstyle, beige blindfold covering the eyes, bare shoulders, head position, shadows, framing and proportions exactly the same. Replace only the visible face with my real face from the uploaded photo, preserving my natural facial structure and skin tone. Make it fully photorealistic with realistic skin, hair, fabric and dramatic lighting. No anime, illustration or cartoon style."
+  },
+  {
+    "docId": "3",
+    "title": "Studio Double Portrait",
+    "category": "Couple",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/3.jpeg",
+    "prompt": "Transform our photo into a photorealistic double portrait in a dark studio. We stand close together, heads gently touching, he wears a black embroidered kurta and she wears a black outfit with gold embroidery, dramatic red rim light outlining both faces and hair against the black background. Keep both faces exactly the same. Soft romantic smiles at the camera, cinematic studio lighting, ultra detailed, vertical 4:5."
+  },
+  {
+    "docId": "4",
+    "title": "Luxury Outdoor Café Fashion",
+    "category": "Trending",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/4.jpeg",
+    "prompt": "Create a stunning ultra-realistic 4K fashion photoshoot of the same girl, wearing a bright pink oversized shirt, white crop top, baggy blue jeans and white sneakers. Multiple beautiful natural poses, elegant earrings, stylish accessories, flowing wavy hair, luxury outdoor café setting, warm golden-hour lighting, cinematic DSLR photography, Instagram influencer aesthetic. Keep her face consistent with the reference image, 4:5 ratio."
+  },
+  {
+    "docId": "5",
+    "title": "Cinematic Indian Woman Portrait",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/5.jpeg",
+    "prompt": "Create an ultra-realistic, high-quality cinematic portrait of a beautiful young Indian woman, inspired by the uploaded reference photo. STRICT SAME FACE — ABSOLUTE PRIORITY: Use my uploaded personal photo as the ONLY and PRIMARY facial identity reference for the female subject. Keep her face exactly the same as in my uploaded photo."
+  },
+  {
+    "docId": "6",
+    "title": "Golden Hour Lakeside Profile",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/6.jpeg",
+    "prompt": "Create an ultra-realistic professional DSLR outdoor side-profile portrait of the exact same young man from the uploaded reference photo. Use the reference image as the ONLY facial identity source to preserve his exact facial features, skin tone, hair, and proportions. Do not change his identity.\n\nPose and Expression: The man is seated calmly on a grassy bank beside a large body of water, captured in a pure side-profile view. His knees are slightly bent, and his arms rest casually on his lap. He tilts his head slightly upward, gazing thoughtfully out over the water with a peaceful, serene expression and a fully closed mouth.\n\nOutfit: A lightweight white long-sleeved button-down shirt, worn slightly unbuttoned at the collar with the sleeves rolled up to the forearms, paired with dark black trousers.\n\nHairstyle and Details: Thick, dark, wavy hair with natural messy volume, paired with a neat beard and moustache. Ensure his mouth is completely closed.\n\nBackground: A tranquil outdoor nature setting during golden hour. The subject is nestled among tall, vibrant green wild grass framing the right side of the image. Behind him stretches a vast, calm lake or river, with the water smoothly reflecting the soft ambient light.\n\nLighting: Dreamy, soft golden hour sunlight. The natural ambient light creates a beautiful, luminous glow on the water's surface and gently highlights the subject's face, hair, and the green grass, producing a highly peaceful and romantic mood.\n\nCamera and Composition: Vertical medium portrait, eye-level angle, 85mm lens, sharp focus on the subject and the foreground grass, with a beautifully blurred, bright water background.\n\nPhotography Style: Cinematic nature portrait, romantic lifestyle aesthetic, photorealistic textures, and a calm, dreamy outdoor vibe.\n\nImportant: Maintain the exact reference facial identity. Ensure the mouth is fully closed. Do not include any floating text or watermarks. Avoid artificial skin smoothing or distorted anatomy.\n\nNegative Prompt: text, watermarks, tattoos, open mouth, visible teeth, cartoon, illustration, painting, low resolution, blurry, distorted anatomy, extra fingers, artificial skin, harsh lighting, studio setting, urban environment, indoor."
+  },
+  {
+    "docId": "7",
+    "title": "Fuzzy Mohair Mirror Selfie",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/7.jpeg",
+    "prompt": "High-quality mirror selfie of a young woman with dark hair styled in a messy high bun with soft, curled tendrils framing her face. She is wearing a fuzzy, white mohair-style cropped sweater adorned with a pattern of small, embroidered red hearts. She is paired with light-wash high-waisted denim jeans. She is holding a white modern smartphone, smiling warmly at the mirror. The background is a minimalist, brightly lit room with soft neutral walls and a hint of green indoor plants."
+  }
+]
