@@ -1,0 +1,273 @@
+8. Use my uploaded photo as the identity reference. Create a realistic mirror selfie wearing an open pink shirt, loose gray jeans, beige cap, black sunglasses, silver chain, and watch. Same pose and pixel-art wall background, warm lighting, DSLR quality, 4K, vertical 9:16. Preserve my face and identity.ur_riyad” watermark in the bottom-right corner.
+9. Create an ultra-realistic 8K cinematic portrait using the uploaded reference photo. Preserve the exact facial identity, hairstyle, beard, and natural skin texture. A stylish young Indian man sitting confidently in the driver's seat of a luxurious black SUV, with the driver-side window open. Wearing a black-and-grey checkered shirt with rolled-up sleeves, black trousers, dark rectangular sunglasses, and a black wristwatch. One hand resting on the steering wheel, the other relaxed near the car door. Thick textured black hair, neatly trimmed beard, confident expression. Beautiful natural daylight, green trees in the background, realistic car reflections, premium lifestyle photography, DSLR quality, sharp facial details, natural colors, ultra-detailed 8K, vertical 9:16 composition. No face change, no distortion, no artificial beauty filter.
+10. Create an ultra-photorealistic true-to-life DSLR photograph that closely matches the second reference image. A young adult Indian woman sitting on and posing with a black Royal Enfield Classic motorcycle outdoors in front of a lush green school/campus entrance. Reproduce the reference composition, camera perspective, subject proportions, motorcycle placement, background environment and natural lighting as closely as possible.
+11. aspect ratio 9:16 , Keep the person exactly as shown in the reference image with 100% identical facial features, bone structure, 4K details, has perfect facial details as reference image,{
+"category": "portrait_creator",
+"category_reasoning": "The image features a single person posing casually with an instrument in an indoor setting, typical of social media or creator content.",
+"adaptable": "subject",
+"subject": "A young man playing a black acoustic guitar while looking away.",
+"subject_details": "Apparent age late teens to mid-20s, thick wavy dark hair with a messy fringe, wearing dark square sunglasses, a light blue and white vertical striped button-down shirt open at the collar, and dark grey denim jeans. A silver ring is visible on the right hand.",
+"setting": "Indoor room, daytime inferred from natural light mixing with a practical lamp.",
+"setting_details": "Wooden built-in bench seat, a textured woven drum shade wall lamp that is turned on, light beige wall, and floor-to-ceiling textured light teal curtains.",
+"composition": "Medium shot, seated, subject placed slightly off-center, shallow depth with elements like the lamp and curtains providing framing.",
+"camera": "Normal to mild telephoto perspective, moderate depth of field with background elements slightly soft.",
+"lighting": "Mixed lighting featuring soft natural daylight from the right mixing with warm practical tungsten light from the wall lamp above left. Soft shadows and relatively low contrast.",
+"color_grade": "Soft, slightly warm highlights with neutral to cool shadows.",
+"color_palette": "Light blue, warm beige, dark grey, light teal.",
+"style": "Casual lifestyle, social media portrait, soft aesthetic.",
+"mood": "Relaxed, contemplative.",
+"textures_materials": "Textured woven lamp shade, crisp cotton shirt, smooth glossy guitar body, heavy fabric curtains, matte wood grain.",
+"post_processing": "Smartphone computational photography, mild HDR, slight skin smoothing, digital sharpening.",
+"recreation_prompt": "A young man with thick dark wavy hair and square sunglasses playing a black acoustic guitar, wearing a light blue and white striped button-down shirt and dark jeans. Seated indoors on a wooden bench, soft natural daylight from the right mixing with warm tungsten light from a woven wall lamp on the left. Medium shot, 50mm lens. Background features a beige wall and textured light teal curtains. Soft lighting, low contrast, casual lifestyle aesthetic, smartphone photography style.",
+"adaptation_prompt": "[YOUR SUBJECT — describe yourself: appearance, outfit, pose] playing a black acoustic guitar. Seated indoors on a wooden bench, soft natural daylight from the right mixing with warm tungsten light from a woven wall lamp on the left. Medium shot, 50mm lens. Background features a beige wall and textured light teal curtains. Soft lighting, low contrast, casual lifestyle aesthetic, smartphone photography style.",
+"negative_prompt": "plastic skin, distorted hands, extra fingers, warped guitar strings, oversaturated colors, harsh flash.",
+"color_science": "Warm practical highlights mixing with neutral daylight, balanced skin tones, slightly lifted blacks, standard digital color space.",
+"filter_name": "Smartphone Default HDR",
+"filter_description": "Mild dynamic range compression, subtle skin smoothing, edge sharpening typical of modern smartphone computational photography.",
+"white_balance": "Auto white balance leaning slightly warm.",
+"color_temperature": "Mixed 3200K practical and 5500K daylight, balanced to approximately 4500K.",
+"tone_curve": "Gentle S-curve, slightly lifted shadows.",
+"dynamic_range": "Standard digital dynamic range, highlights preserved in the lamp, shadows retained in the jeans.",
+"highlight_rendering": "Soft clipping on the lamp interior, smooth rolloff on the shirt.",
+"shadow_rendering": "Open shadows, moderate digital noise in darker areas.",
+"camera_rendering": "Modern smartphone camera, computational depth mapping, digital over-sharpening on edges.",
+"lens_rendering": "Standard normal angle, minimal distortion, mild software-induced bokeh.",
+"noise_profile": "Fine digital luminance noise visible in shadow areas.",
+"grain_profile": "",
+"sharpness_profile": "Digital sharpening applied, noticeable on the hair and shirt stripes.",
+"retouching_analysis": "Mild automated skin smoothing.",
+"portrait_analysis": "Head turned to the right in a three-quarter view, neutral expression, hidden eyes due to sunglasses, relaxed jaw.",
+"facial_expression": "Neutral, focused.",
+"micro_expression": "",
+"skin_rendering": "Smooth, matte finish, slight loss of fine pore detail due to digital processing.",
+"hair_rendering": "High contrast, dense, slightly soft edges from computational depth processing.",
+"lighting_analysis": "Key light from right window, practical warm fill from top left lamp, soft ambient bounce.",
+"visual_style_analysis": "Instagram creator portrait, casual lifestyle, candid aesthetic."
+}
+12. Create a realistic 4K HD black-and-white 2×2 photo collage using the uploaded girl's photo. Keep her original face and identity 100% unchanged—0% face change, no face replacement, no facial modifications. Recreate the same four poses, traditional embroidered salwar kameez with dupatta, long dark hair, silver jewelry, rings, hand mehndi, and simple wall background with soft window shadows. Match the reference image's exact composition, camera angles, and poses.
+13. Use my uploaded personal reference photo as the ONLY identity reference and the seventh supplied scene image as the EXACT scene and pose reference. Recreate the original photograph as faithfully as possible.
+
+STRICT IDENTITY PRESERVATION (ABSOLUTE FACE LOCK): Use my uploaded image as the only identity reference. Preserve the exaci e exact same real face, hairstyle, beard, facial proportions, skin tone ,skin tone and identity. . No alterations what whatsoever.
+
+HAIRSTYLE LOCK: My hair must match my personal reference exactly, including the hairline, curl pattern, texture, volume, length, and natural shape. Do not copy the original scene model's hairstyle if it differs from mine.
+
+BODY PROPORTION LOCK: Preserve my actual body build, natural physique, shoulder width, chest, waist, arms, and overall proportions from my personal reference photo. Do not make me thinner, heavier, taller-looking, or more
+
+muscular.
+
+GLASSES LOCK: If my personal reference photo includes glasses or sunglasses, reproduce the exact same eyewear with identical frame shape, color, lens tint, size, and fit. If the reference contains no eyewear, do not add any. Keep eyewear
+
+consistent throughout the entire seven-photo series.
+
+FIXED OUTFIT: Plain white long-sleeve shirt with a folded collar, natural cotton texture, realistic stitching, and
+
+believable fabric creases. Pair it with oversized relaxed-fit dark blue or charcoal-black jeans. No logos, graphics, or additional accessories.
+
+POSE AND EXPRESSION: Recreate the seventh image exactly. The man stands with his back and shoulder close to the same large tree trunk. One arm is raised and bent, with his hand resting naturally behind his neck or head. His opposite hand rests casually inside the front pocket of his oversized jeans. His head is slightly tilted toward the camera, and he has a relaxed, friendly smile. Match the original elbow height, wrist position, shoulder angle, torso lean, head tilt, hand placement, and framing precisely.
+
+ENVIRONMENT: Keep the same large textured tree trunk on the left, lush green woodland, soft sunlit foliage, distant tree trunks, and natural bokeh. Preserve the original composition and background perspective.
+
+LIGHTING AND CAMERA: Natural warm sunlight, realistic light falloff, soft shadows, lifelike skin tones, authentic DSLR RAW appearance, 85mm lens, f/1.8, shallow depth of field, crisp subject details, and softly blurred background.
+
+ULTRA REALISTIC QUALITY: Highest available image resolution with 8K-quality detail. Render natural skin pores, individual hair strands, realistic white cotton fabric, accurate oversized denim folds, anatomically correct hands, natural highlights and shadows, subtle film grain, and balanced cinematic color grading. No blur, compression artifacts, fake HDR, excessive smoothing, artificial glow, oversaturated colors, distorted anatomy, or AI-generated look.
+
+ABSOLUTE SCENE CONSISTENCY: Keep the original pose, tree, background, lighting, camera position, perspective,
+
+and framing unchanged. Only replace the original character with me and replace the red shirt with my specified white shirt. Preserve the oversized jeans and natural body proportions.
+
+ASPECT RATIO: Vertical 3:4.
+
+FINAL REQUIREMENT: The image must appear to be the exact original photograph with only the character identity and specified shirt changed. My real face, hairstyle, eyewear, skin tone, and body shape must remain faithful to my personal reference image.
+14.aspect ratio 9:16 , Keep the person exactly as shown in the reference image with 100% identical facial features, bone structure, 4K details, has perfect facial details as reference image,{
+"category": "portrait_creator",
+"category_reasoning": "The image features a single person in a casual, creator-style pose and setting, likely intended for social media content.",
+"adaptable": "subject",
+"subject": "Young South Asian woman standing, gently running her left hand through her hair, looking directly at the camera.",
+"subject_details": "Late teens to early twenties, shoulder-length dark brown hair with soft waves, gentle closed-mouth smile, wearing a black sleeveless crop top, black skirt, heavy silver choker necklace, silver earrings, thick silver bangle on her right wrist, and a vibrantly patterned embroidered dupatta draped over her left shoulder.",
+"setting": "Indoor event or studio setting, dimly lit environment with warm practical lighting.",
+"setting_details": "Dark olive or brown draped fabric backdrop, t
+15. Create an ultra-realistic 8K cinematic portrait using the uploaded reference photo. Preserve the exact same face, hairstyle, skin tone, and identity.
+
+A stylish young Indian man with messy black hair, a neatly trimmed beard, and black sunglasses, wearing a black polo T-shirt, light grey baggy jeans, black-and-white sneakers, and a black wristwatch. He is sitting casually on the rear of a luxurious black sports car, with both legs hanging naturally and a relaxed, confident pose.
+
+Beautiful golden sunset over rugged mountains, a scenic desert highway, warm golden-hour lighting, realistic shadows, and a premium cinematic atmosphere. Capture the entire car and full body in a vertical 3:4 composition, with professional DSLR photography, natural skin texture, sharp details, and realistic colors.
+
+Negative prompt: No face changes, no distorted hands, no extra fingers, no unnatural body proportions, no artificial skin smoothing, no blurry details.
+
+16. Use the uploaded image as the exact face and appearance reference. Create an ultra-realistic 8K cinematic festive portrait of the same young Indian woman, preserving her exact facial features, face shape, eyes, eyebrows, nose, lips, hairstyle, skin tone, natural smile and identity. 100% face preservation — no face change, no beautification, no artificial facial modification.
+
+She is wearing a stylish black sleeveless blouse with a beautiful cream-and-black floral long skirt, traditional golden jhumka earrings, maang tikka and multiple golden bangles. She is gracefully holding a decorated brass thali filled with glowing diyas and incense sticks.
+
+Create a warm, elegant Diwali celebration background with a beautiful Lord Ganesha idol softly blurred in the background, glowing candles, diyas, golden fairy lights and subtle marigold decorations. Use cinematic warm lighting, realistic diya glow, natural skin texture, soft depth of field, beautiful bokeh, premium DSLR photography, sharp facial details and realistic fabric texture.
+
+Add a small elegant title at the bottom:
+“✨ शुभ दीपावली ✨”
+Use a premium stylish Devanagari calligraphy font, clean gold lettering with a subtle glow, perfectly centered and professionally integrated into the composition.
+
+Ultra-detailed, photorealistic, cinematic color grading, HDR, 8K resolution, crisp focus, realistic lighting, premium festive photography, Instagram-worthy composition, no watermark, no extra people, no distorted hands or fingers.
+
+17. Ultra-photorealistic 8K cinematic DSLR fashion portrait of a young South Asian man sitting casually on a minimalist black metal-framed chair in a sophisticated modern study room. STRICT IDENTITY LOCK: Use the uploaded reference photo as the exact facial identity reference. Preserve the original face shape, forehead, eyebrows, eyes, nose, lips, jawline, cheeks, skin tone, natural facial asymmetry and exact beard and moustache style. Do not alter or beautify the face.
+18. A beautiful young woman wearing an elegant ivory-white embroidered salwar suit with golden detailing and a sheer dupatta, long wavy dark hair, traditional statement earrings, gently touching her earring, standing beside vibrant red bougainvillea flowers and a white stone wall, warm golden-hour sunlight, natural shadows, realistic skin texture, candid pose, aesthetic photography, ultra-realistic, HD quality, 4K, medium full-body portrait.
+19. A beautiful young Indian woman with long, voluminous, wavy black hair, a small bindi, delicate earrings, and a soft natural smile. She is wearing a green and pink paisley-print kurti with three-quarter sleeves, a pink hair bow, a blue bracelet, and a black wristwatch. Her hands are gently clasped in front of her.
+
+She stands against a beige brick wall illuminated by warm golden-hour sunlight, creating beautiful natural shadows. Add a thin white hand-drawn outline around her silhouette, surrounded by cute pastel pink and white doodles of hearts, smiling clouds, tiny stars, sparkles, and a small peach illustration.
+
+Soft, dreamy aesthetic, natural skin texture, realistic facial details, warm cinematic lighting, crisp focus, premium DSLR photography, high-resolution 8K quality, Instagram-ready vertical 9:16 composition.
+
+Do not change the face or identity. Keep the original outfit, pose, hairstyle, and background. Avoid artificial skin smoothing, distorted facial features, or extra fingers.
+20. Ultra realistic cinematic portrait of a handsome young man smiling and looking sideways at night, messy wavy black hair, well groomed beard, black oversized shirt with open collar, silver ear piercing, layered necklace, warm orange rim lighting on hair, dark moody background with blurred city bokeh lights, shallow depth of field, high contrast, soft skin texture, candid expression, DSLR photography, 85mm lens, f/1.4, sharp focus on face, orange and black color tone, aesthetic Instagram style.
+21. A beautiful young Indian woman posing gracefully outdoors, wearing a lavender-grey floral printed saree with a black sleeveless blouse. Long, voluminous, naturally wavy dark hair cascading over one shoulder, round black sunglasses, elegant silver jhumka earrings, delicate necklace, white bangles and rings. Soft smile, looking sideways, one hand gently holding the saree. Minimal makeup, natural glowing skin. Aesthetic white textured wall and greenery in the background, soft natural daylight, dreamy candid photography, realistic skin texture, DSLR portrait, 85mm lens, shallow depth of field, ultra-realistic 4K HD.
+Keep the face natural and realistic.
+22. Create a photorealistic 9:16 mirror selfie of a beautiful young woman with long, thick dark wavy hair, wearing a sheer light-blue outfit and elegant silver teardrop earrings. Her head is slightly tilted, one hand gently touching her neck, with a soft confident expression and subtle pout. A smartphone on a black tripod is visible in the mirror, with a warm beige-grey indoor background. Soft diffused lighting, natural skin tones, realistic hair and fabric, subtle beauty look, high-detail 4K photography.
+23. Ultra-realistic 8K portrait of a young woman in a black sleeveless blouse and shimmering black saree, long wavy brown hair, silver jhumka earrings, and soft makeup. Sitting beside a wooden vanity, resting her chin on one hand with a gentle smile, looking sideways. Mirror with glowing bulbs, pink roses in a glass vase, warm golden lighting, luxurious dressing room, cinematic photography, natural skin texture, sharp details. Preserve original face and identity.
+24. Photorealistic cinematic night portrait of a beautiful Indian woman in dusty pink floral embroidered saree with scalloped border. She is standing in 3/4 side profile, looking up and smiling softly, holding a glowing orange sky lantern with both hands above her head.Warm golden string lights bokeh in dark background, soft warm glow on face from lantern, shallow depth of field, 9:16 vertical, ultra-detailed, film look.
+25. Create an ultra-realistic 4K HD mirror selfie using the uploaded girl's photo. Preserve her original face, facial features, identity, and skin tone 100% exactly, with absolutely no face changes. She is wearing a bright red fitted half-sleeve T-shirt and blue denim jeans, holding a pink iPhone with both hands. Long, beautiful black hair, cute natural smile, elegant pose. A modern aesthetic room with a wooden wall, warm LED lighting, and a small green plant. Professional iPhone photography, soft natural lighting, realistic skin texture, sharp details, premium quality. Do not alter the original face.
+26. A close-up portrait of a young man with thick, messy dark brown hair swept upwards and a well-groomed beard and mustache. He is wearing stylish square sunglasses featuring a dark tint and thin gold metal frames. His outfit consists of an open, crisp white collared shirt with subtle embroidery on the chest. He poses with a serious, confident expression, tilting his head slightly back. The background is a soft, out-of-focus sandy desert landscape under bright, natural sunlight, creating a warm, golden-hour aesthetic.
+27. Use the uploaded image as the exact face and appearance reference. Create an ultra-realistic 8K full-body cinematic portrait of the same young Indian man, preserving his exact facial features, face shape, hairstyle, skin tone, eyes, eyebrows, nose, lips, jawline, beard, natural expression, body proportions and identity.
+
+100% face preservation — no face change, no beautification, no artificial facial modification, no skin smoothing, no hairstyle change.
+
+The man is wearing the same elegant mustard/golden traditional Indian kurta with a matching tailored long blazer/coat. Keep the outfit’s exact color, design and fitting. He is wearing stylish black rectangular sunglasses. His hairstyle is neat, voluminous and naturally styled, with a well-groomed beard.
+
+Pose: standing confidently in front of luxurious warm golden decorative fairy lights, one hand gently touching the hanging lights while the other hand rests naturally inside the blazer pocket. Relaxed, confident and sophisticated expression.
+
+Background: dense hanging warm-white golden string lights creating a beautiful luxurious festive atmosphere, with strong cinematic golden bokeh, glowing circular light orbs, realistic depth and soft light trails.
+
+Lighting: warm golden cinematic lighting, soft highlights on the face and outfit, realistic shadows, natural skin texture, subtle rim light, premium festive photography look.
+
+Camera: professional DSLR photography, full-body composition, 50mm portrait lens, shallow depth of field, realistic bokeh, sharp subject focus, high dynamic range, natural perspective.
+
+Color grading: rich warm golden tones, elegant contrast, realistic skin colors, premium luxury wedding/festival aesthetic.
+
+Ultra-detailed fabric texture, realistic hair strands, detailed beard, realistic sunglasses reflections, natural hands and fingers, photorealistic skin texture, professional fashion photography, HDR, 8K UHD, extremely sharp details.
+
+Aspect ratio: 4:5 vertical.
+
+IMPORTANT: Keep the exact same person and identity from the uploaded reference image. Do not change the face, hairstyle, skin tone, outfit color, body proportions or accessories. No extra people, no distorted hands, no duplicate body parts, no watermark, no text.
+
+28. Create an ultra-realistic 4K photograph using the uploaded person's exact original face and identity (100% unchanged). Recreate the reference photo exactly: same pink knitted sweater, white wide-leg trousers, white sneakers, long open hairstyle, same sitting pose with one hand supporting the cheek and the other resting on the knee. Keep the same lush green garden background, camera angle and composition. Only the face should match the uploaded person. Natural iPhone 17 Pro photography, realistic skin texture, sharp details, no face distortion or beauty filter.
+29. Create an ultra-realistic 4K portrait using my uploaded photo. Preserve my exact original face, facial features, skin tone and identity 100% unchanged—not even 1% alteration. No face swap or facial editing. Dress me in a beautiful white floral suit with a bright pink dupatta, matching bangles and elegant traditional earrings. Style my hair in long, flowing waves. Pose me gracefully with one hand touching my hair, looking slightly sideways with a gentle smile. Create a beautiful circular frame of pink cherry blossoms and realistic pink butterflies around me, with a soft dreamy garden background. Professional DSLR photography, natural skin texture, soft lighting, realistic colors, sharp focus, premium 4K quality. Keep my face exactly as in the uploaded photo.
+30. ```json  "project": { "title": "MUSIC HEALS YOU – Sunset Music Therapy Poster", "category": "Emotional Cinematic Portrait & Music Poster", "style": "Ultra-realistic, cinematic, moody, inspirational aesthetic", "quality": "8K Ultra HD", "aspect_ratio": "9:16", "resolution": "1080x1920", "orientation": "Vertical" }, "identity": { "reference": "Use uploaded personal photograph as the only facial identity reference", "face_lock": "Strict identity preservation",
+31. A beautiful young Indian woman wearing an elegant traditional dark olive-green saree, holding a glowing clay diya gently with both hands. Her face illuminated by the warm golden light of the diya, peaceful expression, looking down at the flame, long flowing black hair, small black bindi, traditional golden jhumka earrings, subtle makeup, cinematic low-key lighting, deep black background, ultra-realistic photography, 4K HD, dramatic shadows, warm festive aesthetic, professional portrait photography. 
+32. A beautiful young Indian woman wearing a luxurious champagne-golden embroidered saree with matching blouse, traditional gold jewellery, elegant necklace, jhumkas, bangles, tiny black bindi and delicate nose ring. Long, voluminous wavy black hair cascading over one shoulder. Sitting gracefully while lighting a traditional clay diya with a matchstick, looking down at the flame with a soft smile. Beautiful Diwali background with glowing diyas, warm golden fairy lights and dreamy bokeh. Cinematic warm lighting, DSLR portrait photography, realistic skin texture, ultra-realistic, 4K HD. Preserve the exact facial identity from the reference image.
+33. Use the uploaded photo as the face reference and keep the face exactly the same (100% identical facial features, natural skin tone and expression, no beautifying or changing the face). A handsome young man standing on a rooftop during Diwali evening, holding a glowing sky lantern in his hands. The sky is filled with floating lanterns creating a warm, festive atmosphere. Golden “HAPPY DIWALI” text made of lights appears in the sky. The man wears a mustard-yellow kurta . Warm lighting highlights his face, giving a cinematic, dreamy Diwali vibe. The rooftop is decorated with string lights, and the background shows a softly lit city skyline under a twilight sky.
+
+Style:
+Cinematic, festive, warm tones, high detail, soft depth of field, golden-hour lighting, realistic photography style.
+34. Create a realistic full-body mirror selfie of a beautiful young Indian girl wearing a light blue saree, standing in front of a stylish wavy mirror with beautiful blue LED lighting around it. Keep the same bedroom background, plants, bed, and warm lighting. One hand rests on her waist while the other holds a smartphone. Ultra-realistic, sharp details, natural face, full zoom out.
+35. ️A medium shot of a young woman with long, dark hair standing outdoors in front of a dense green bush with clusters of dark red bougainvillea flowers. She is wearing an off-white cotton kurti featuring black traditional ethnic embroidery on the front panel and patterned sleeves.She is captured candidly, looking away to the side, with her right hand raised to partially block her face.She wears a thin silver or metallic bangle on her wrist.The background features a muted beige wall behind the.
+36. Create an image features a young woman standing outdoors and posing confidently for a portrait. She is wearing a deep blue long-sleeved kurta embellished with small white floral patterns throughout. The square neckline and sleeve cuffs are detailed with delicate white lace trimming. Her long, dark hair is styled naturally, falling over her shoulders with loose bangs sweeping across her forehead. She wears a subtle gold chain necklace and a light-colored beaded bracelet on her wrist.
+37. Create a highly realistic, professional 3:4 portrait photograph of the same young South Asian man seated confidently on a modern dark woven-rattan outdoor lounge sofa in a luxurious tropical patio. POSE & BODY LANGUAGE: The man is seated in a relaxed, stylish cross-legged pose. One leg is crossed naturally over the other, with the upper leg extending diagonally toward the right side of the frame. His lower leg extends downward toward the foreground.
+38. Use the attached reference image and keep the person’s face, facial features, and identity exactly the same — no changes to their appearance. Create a premium 9:16 mirror selfie of a young woman in a modern bathroom. A tall pill-shaped mirror with a thin black frame glows with a warm LED halo against slate-grey microcement walls. A walnut wood panel and a black rain shower are visible in the reflection.
+39. Create a dark, cinematic digital oil-painting portrait of a young man against a deep crimson-red textured background, vertical 3:4 aspect ratio. The man has messy, wavy black hair and is wearing a black three-piece suit vest, a crisp white collared shirt, a slim black tie, and classic round black sunglasses. Strong contrast, moody low-key studio lighting, commanding noir editorial aesthetic.
+40. Use my uploaded reference image ONLY as the identity source. The person must remain fully recognizable as the same person. Do not change identity, face shape, age appearance, gender, or unique facial characteristics. 
+
+An ultra-realistic, photorealistic portrait of a young South Asian woman in her early 20s with a warm, radiant smiling expression and gentle eyes, captured from a medium close-up angle with a slight head tilt to the side. Her dark brown, voluminous, long layered hair falls softly around her shoulders, with some strands gently blowing across her face. She has natural skin texture, soft facial proportions, a delicate jawline, and a joyful open-mouthed smile showing neat teeth. She is wearing traditional ethnic attire consisting of a white inner top paired with a rich maroon patterned dupatta draped over her shoulders, accessorized with a delicate silver oxidised choker necklace and matching small jhumka earrings. Her right hand is raised near her hair. The background is a soft-focus outdoor setting with warm natural sunlight highlighting her features and creating a gentle cinematic depth of field. 
+
+Ultra realistic, photorealistic, image ratio Strictly 4:5, 8K UHD, extremely detailed, natural skin texture, realistic hair details, professional camera quality, sharp focus, realistic lighting, cinematic quality, no AI generated look.
+
+Avoid: Face distortion, different identity, changed facial features, fake skin, plastic skin, cartoon look, AI artifacts, blur, low quality, extra fingers, wrong body proportions, incorrect colors, unnatural lighting.
+41. Surreal fine-art editorial photograph of a young Indian man sitting on a dark wooden chair tilted at a dynamic angle, head bowed and one hand resting at his collar, in quiet contemplation. Messy dark curly hair falling over his eyes, short dark beard, black leather band on his wrist. Wearing a black textured long-sleeve shirt, loose cream linen wide-leg trousers with natural creases and black leather derby shoes.
+42. A mysterious young woman in a flowing deep red traditional saree photographed from behind and slightly side profile, holding a glowing oil lamp diya) in her hands in a dark room. Warm golden candlelight softlv illuminates her face, fingers, and hair, creating dramatic shadows against a black backaround. She wears large ornate silver jhumka earrings, delicate hair ewelry chains draped across her hair, red bangles, and elegant rings. Long silky dark hair cascades down her back.
+43. Create an ultra-realistic 4K full-body mirror selfie using the uploaded person's exact face and identity, preserving facial features 100% unchanged. Recreate the exact same stylish pose: one hand holding a smartphone in front of the mirror, other hand inside the pocket, legs crossed naturally. Wear a premium black embroidered kurta, black trousers, black loafers, silver wristwatch and stylish black sunglasses. Background features a large artistic oval-shaped mirror with glowing golden LED borders, luxurious dark wooden hallway, warm ceiling spotlights and elegant golden interior decor. Match the reference composition, camera angle, lighting, outfit and overall aesthetic perfectly. Natural skin texture, realistic proportions, sharp iPhone-quality photography, ultra-detailed 4K, full-screen vertical portrait.
+44. Turn the uploaded photograph into an ultra-realistic 3D framed artwork, mounted on a warm textured beige wall with a slim ivory border. Keep the original image completely unchanged, preserving the person's exact identity, face, pose, outfit, scen-ery, colours and composition. Do not modify or recreate any original details. Create a natural 3D pop-out illusion by making suitable foreground elements from the photograph extend beyond the frame into the surrounding space. Add realistic depth, layered perspective, soft shadows and natural lighting for a convincing dimensional effect. Maintain a premium editorial photography aesthetic. Use a vertical 3:4 composition, show the entire frame with sufficient wall space around it. Photorealistic only. No cartoon effects, distorted anatomy, duplicated objects, invented elements, text, logos or watermarks.
+45. Use my uploaded photo as face reference. Keep the face exactly the same as the reference, natural skin texture, no beautify filter. Create a dreamy aesthetic phone wallpaper: a top-down overhead drone-style shot of a young woman lying on her back in a vast field of soft pink, magenta and white cosmos flowers. She occupies only the lower half of the frame; the entire upper half is dense pastel cosmos blooms fading into soft morning mist and gentle blur, leaving clean empty space at the top for the phone clock. Pose: relaxed, long dark wavy hair fanned out over the flowers, eyes gently closed, a peaceful soft smile, one hand resting on her chest holding a single pink cosmos flower, the other arm relaxed at her side. Outfit: an ivory-white chikankari Anarkali kurta with full sleeves and delicate tonal embroidery, a sheer soft-peach chiffon dupatta with white floral embroidery spread across the flowers beside her, small pearl drop earrings and a tiny bindi. Lighting: soft diffused early-morning light with a lig
+46. Create an ultra-realistic 8K HD cinematic fashion portrait of the same young South Asian man from the uploaded reference photograph.
+
+STRICT FACE IDENTITY PRESERVATION:
+Use the uploaded reference photo as the ONLY facial identity source. Preserve the exact same recognizable face, facial structure, eyes, nose, lips, jawline, moustache, beard, skin tone and natural proportions. Do not change facial identity.
+
+HAIRSTYLE:
+Thick, messy, naturally curly black hair with voluminous textured curls falling slightly over the forehead.
+
+OUTFIT:
+A premium oversized dark chocolate-brown suede leather jacket with a wide collar and visible zipper, paired with a plain black T-shirt. Stylish black rectangular sunglasses and a small silver hoop earring.
+
+POSE & EXPRESSION:
+Three-quarter side pose, body slightly turned sideways, head tilted slightly upward, looking confidently toward the camera. Calm, serious and mysterious expression.
+
+BACKGROUND:
+Plain warm beige-grey studio wall with a strong, realistic shadow of the subject visible behind him.
+
+LIGHTING:
+Dramatic warm side-flash photography, moody low-key lighting, soft highlights on the face, deep natural shadows and cinematic contrast.
+
+CAMERA & COMPOSITION:
+Professional DSLR photography, 85mm portrait lens, chest-up framing, shallow depth of field, luxury men's fashion editorial photography.
+
+IMAGE QUALITY:
+Ultra-realistic 8K UHD, HDR, highly detailed skin texture, sharp focus, realistic hair strands, premium dark color grading, subtle film grain, professional cinematic photography, vertical 9:16 composition.
+
+NEGATIVE PROMPT:
+No face change, no different person, no cartoon effect, no plastic skin, no extra fingers, no distorted sunglasses, no blurry face, no artificial lighting, no watermark, no text.
+47. Create an ultra-realistic 8K HD cinematic fashion portrait of the same young South Asian man from the uploaded reference photograph.
+
+STRICT FACE IDENTITY PRESERVATION:
+Use the uploaded reference photo as the ONLY facial identity source. Preserve the exact same recognizable face, facial structure, eyes, nose, lips, jawline, moustache, beard, skin tone and natural proportions. Do not change facial identity.
+
+HAIRSTYLE:
+Thick, messy, naturally curly black hair with voluminous textured curls falling slightly over the forehead.
+
+OUTFIT:
+A premium oversized dark chocolate-brown suede leather jacket with a wide collar and visible zipper, paired with a plain black T-shirt. Stylish black rectangular sunglasses and a small silver hoop earring.
+
+POSE & EXPRESSION:
+Three-quarter side pose, body slightly turned sideways, head tilted slightly upward, looking confidently toward the camera. Calm, serious and mysterious expression.
+
+BACKGROUND:
+Plain warm beige-grey studio wall with a strong, realistic shadow of the subject visible behind him.
+
+LIGHTING:
+Dramatic warm side-flash photography, moody low-key lighting, soft highlights on the face, deep natural shadows and cinematic contrast.
+
+CAMERA & COMPOSITION:
+Professional DSLR photography, 85mm portrait lens, chest-up framing, shallow depth of field, luxury men's fashion editorial photography.
+
+IMAGE QUALITY:
+Ultra-realistic 8K UHD, HDR, highly detailed skin texture, sharp focus, realistic hair strands, premium dark color grading, subtle film grain, professional cinematic photography, vertical 9:16 composition.
+
+NEGATIVE PROMPT:
+No face change, no different person, no cartoon effect, no plastic skin, no extra fingers, no distorted sunglasses, no blurry face, no artificial lighting, no watermark, no text.
+48. Title: Elegant Birthday Mirror Prompt
+
+Ultra-realistic mirror selfie of a young Indian woman posing slightly sideways while holding a black smartphone and a pastel pink rose bouquet. She wears an elegant cream embroidered Anarkali-style outfit with sheer dupatta, puff sleeves, delicate necklace, bracelet, watch and floral ring. Long flowing black hair, gentle smile, brown eyes, natural makeup, cozy beige bedroom, birthday cake, warm lamp glow, cinematic lifestyle photography, shallow depth.
+49. A moody, cinematic portrait photo of a young man with curly black hair, wearing black sunglasses and a black sweater, standing sideways with a slight turn towards the camera, looking with the same eye and head angle as the reference image, maintaining a confident, calm and serious expression. Keep the subject's pose, hand position, and overall body posture exactly the same as the reference. Use the same plain wall background, soft shadow on the wall, vintage film grain effect, warm desaurated tones, low saturation, subtle blurred texture, soft studio/room lighting from the side creating a shadow, shallow depth of field, minimal composition, no extra elements, no text, no logos. no watermark, ultra detailed, photorealistic, premium editorial photography.
+50. Preserve the exact same face, facial features, skin tone, eyes, nose, lips, face shape, hairstyle, and natural expression — no face change, no beautification, no facial reshaping.
+
+She is wearing an elegant dusty-rose/pink embroidered traditional outfit with delicate floral detailing and a small pendant necklace. Her long dark hair falls naturally around her shoulders. She rests her chin gently on one hand while looking slightly toward the left with a soft, calm expression.
+
+Create a warm golden candlelight atmosphere with realistic skin highlights, soft shadows, cinematic low-key lighting, subtle golden bokeh lights in the dark background, a vase of red roses in the foreground, scattered rose petals, and a glowing glass candle on the table.
+
+Professional DSLR photography, natural skin texture, realistic fabric details, shallow depth of field, soft background blur, cinematic color grading, high dynamic range, ultra-detailed, sharp face, realistic lighting, 8K ultra-realistic quality.
+
+Do not change the person's identity, hairstyle, facial proportions, or natural appearance. No extra people, no text, no watermark.
+51. Create an ultra-realistic 4K HD portrait using the uploaded girl's photo. Preserve her original face, identity, and facial features 100% unchanged.
+
+She is wearing a beautiful mint-green traditional saree with elegant embroidery, large golden jhumka earrings, and long wavy black hair. Standing with her back slightly turned, looking over her shoulder with a soft smile.
+
+Beautiful green garden background, natural sunlight, dreamy bokeh effect, professional DSLR photography, realistic skin texture, cinematic lighting, sharp focus, 4K HD quality. Do not change the face.
+
+52. A dreamy close-up portrait of a beautiful young woman with long, dark, shiny hair, eyes gently closed with a soft peaceful smile. A large white hibiscus flower with a red center tucked behind her ear. She has glowing dewy skin, soft peachy blush, glossy pink lips, and natural soft glam makeup. She is wearing a delicate cream-colored lace spaghetti-strap top and a tiny sparkling earring.
+53. Create an ultra-realistic 4K HD cinematic portrait of a stylish young man. Messy voluminous wavy dark-brown hair, neatly trimmed beard, black rectangular luxury sunglasses, small diamond stud earring. Wearing a premium brown designer checkered shirt with an open collar. Serious attitude, looking sideways with a confident expression. Beautiful dark blurred outdoor background, strong warm golden sunlight coming from the upper left, natural lens flare, cinematic shadows and rich golden-brown color grading. Authentic DSLR photography, realistic skin texture, ultra-sharp details. Preserve the uploaded boy's exact original face and identity. Match the reference pose, outfit, lighting and composition.
+54. A professional outdoor portrait photograph of a woman has perfect facial details as reference image, long, straight, dark hair, shot with a shallow depth of field and a warm, slightly faded filmic color grade. The subject is framed from the waist up in a medium close-up, looking directly into the camera with a warm, genuine smile showing her teeth. Her head is tilted affectionately to her right, resting her chin gently against her lightly closed right fist. She has a small black bindi on her forehead, soft eyeliner, and natural, warm skin tones with authentic, subtle texture. In her left hand, positioned near her chest, she holds a single vibrant yellow sunflower with green leaves; the lower stem of the flower is wrapped in clear, reflective cellophane plastic. She is wearing a white outfit layered with a prominent black-and-white block-print floral dupatta draped heavily over her shoulders and arms, featuring intricate traditional leaf and flower motifs. Subtle details include a delicate white lace trim on h
+55. A highly realistic, ultra-detailed cinematic portrait of a young Indian man standing casually outdoors in a beautiful garden courtyard. He has thick, voluminous, naturally wavy dark brown hair styled in a fluffy, messy layered hairstyle, a youthful clean-shaven face, and a calm, confident expression while looking directly at the camera.
+56. young Indian girl posing indoors against a soft pink background,wearing a light pink saree with delicate floral embroidery near the border. She has long straight dark hair, small bindi on her forehead, and natural glowing skin subtle makeup with lightpink lipstick,expressive eyes with eyeliner. wearing a smartwatch with █ golden strap, small earrings, and a simple necklace.looking slightly to the sidewith a calm and innocent expression. lighting
+57. A cinematic, ultra-realistic fashion portrait of a handsome young man with thick, voluminous, naturally wavy dark hair, a subtle moustache and light stubble, wearing stylish transparent-frame black sunglasses. He is dressed in a sophisticated black oversized blazer over an unbuttoned white dress shirt, with a loosely hanging black tie and a minimalist silver pendant necklace. His head is turned slightly to the right, gazing confidently into the distance with a calm, charismatic expression.
+
+Dynamic urban background with horizontal motion blur, creating a sense of speed and movement. Warm golden-hour sunlight illuminates his face and hair, creating dramatic highlights and deep cinematic shadows. Luxury editorial fashion photography, shallow depth of field, sharp facial details, realistic skin texture, professional DSLR photography, high contrast, sophisticated color grading, 85mm portrait lens, photorealistic, 8K quality, vertical composition.
+
+Style: Luxury menswear campaign, cine
+58. Ultra-realistic portrait of a young South Asian woman wearing an ivory saree with rich magenta floral embroidery and matching blouse, long smooth silky black hair, golden jhumka earrings, subtle bindi, gentle smile with downcast eyes, one hand touching her neck, beautiful blurred green garden background, soft natural lighting, DSLR photography, 4K.
+59. Create an image shows a woman outdoors, sitting on a bench in a natural setting. She is wearing a bright yellow saree made of a sheer, lightweight fabric. The saree is decorated with blue scalloped edges along its borders. It features floral embroidery with blue and yellow flower designs and green leaves. The fabric gracefully drapes over the bench and cascades down toward the ground. She has long, dark hair that hangs down over her shoulder and back.
+60. Premium ultra-realistic 8K vertical 2:3 portrait of the same adorable 6-year-old Indian boy, preserving his exact reference face, cute round cheeks, expressive dark-brown eyes, fluffy voluminous black hair and innocent natural smile.He wears an oversized light-blue full-sleeve shirt, relaxed black cargo pants█ clean white sneakers and a simple child-safe smartwatch.Full-body mirror selfie, holding a smartphone in one hand.
+61. Use the uploaded person's photo. Preserve their original face and identity exactly. Create an ultra-realistic full-body 4K night portrait of the person standing confidently in front of a luxurious glossy black SUV. Light blue premium shirt, black formal trousers, white sneakers and stylish wristwatch. One hand resting on the front grille and the other in the pocket. Happy, confident smile, looking directly into the camera lens. Show the complete front of the SUV, including both glowing headlights and amber indicator lights. Beautiful urban night background, decorative street lights, realistic reflections, natural shadows, professional iPhone 17 Pro photography, HDR, crystal-clear details, realistic skin texture, premium cinematic color grading. Vertical 4:5 composition. No face alteration, no artificial appearance.
+62. Create an ultra-realistic 8K cinematic portrait of a beautiful young Indian woman wearing a luxurious golden-beige silk saree with intricate gold embroidery and a deep maroon velvet blouse with heavy golden embroidery. Her black hair is styled in a traditional low bun decorated with fresh white jasmine flowers. She wears elegant gold bridal jewellery, a maang tikka, matching earrings, a delicate necklace, and maroon and gold bangles. A small black bindi on her forehead, beautiful mehndi on her hand. She gently touches her ear while looking over her shoulder with a sweet natural smile. Warm golden wedding lights, beautifully decorated traditional wedding venue, soft floral decorations, dreamy golden bokeh background, professional DSLR photography, shallow depth of field, natural skin texture, cinematic warm lighting, sharp facial details, premium Indian wedding photography, 8K UHD quality. Preserve the exact face and identity from the reference photo, no face alteration, no watermark, no text.
+63. Stylish young (Followed by given picture face 100% unchanged) leaning confidently on a black railing, wearing white Shirt with rolled sleeves and baggy light blue jeans, no t-shirt, 100% accurate eyes matching, square sunglasses. Voluminous, well-styled hair, shot in soft natural daylight against a grey concrete wall, creating a clean, urban aesthetic█ Editorial fashion vibe 
+At the bottom corner, add an elegant handwritten signature that reads “NK” in
+64. Ultra-photorealistic 8K traditional Indian woman mirror selfie, vertical 9:16, realistic smartphone photography. STRICT FACE IDENTITY LOCK: Preserve the exact recognizable facial identity of the adult Indian woman from the uploaded face reference, including natural skin tone, facial structure, eyes, nose, lips, jawline and realistic body proportions.
+65. cinematic black-and-white portrait of a young man sitting on a simple wooden chair in a dark studio. A single dramatic spotlight from the top-left corner shines down, creating a strong beam of light and deep shadows around him. The man is wearing a black shirt, slightly leaning forward, looking down at a smartphone in his hands. His expression is calm, focused, and slightly introspective. The lighting highlights his face and upper body while the rest fades into darkness. High
+66. A professional outdoor portrait photograph of a woman has perfect facial details as reference image, long, straight, dark hair, shot with a shallow depth of field and a warm, slightly faded filmic color grade. The subject is framed from the waist up in a medium close-up, looking directly into the camera with a warm, genuine smile showing her teeth. Her head is tilted affectionately to her right, resting her chin gently against her lightly closed right fist. She has a small black bindi on her forehead, soft eyeliner, and natural, warm skin tones with authentic, subtle texture. In her left hand, positioned near her chest, she holds a single vibrant yellow sunflower with green leaves; the lower stem of the flower is wrapped in clear, reflective cellophane plastic. She is wearing a white outfit layered with a prominent black-and-white block-print floral dupatta draped heavily over her shoulders and arms, featuring intricate traditional leaf and flower motifs. Subtle details include a delicate white lace trim on h
+67. Use my uploaded photo. Keep my face 100% identical, with no changes to facial features or identity. Create a realistic 4K portrait of a beautiful young woman wearing an elegant black embroidered saree, long wavy black hair, silver earrings, black bangles, and mehndi on hands. Standing in a stylish pose with hands together, gentle smile, navy blue and warm terracotta background, soft cinematic lighting, professional DSLR photography, natural skin texture, ultra-realistic details. Do not change my face or expression.
+68. Use my uploaded tace photo as the ONLY identity reference. Recreate the same ultra-realistic 9:16 black-and-white portrait of me leaning out of an open car window, wearing a black open-collar shirt and black rectangular sunglasses. Head turned sideways, looking down with a calm expression. Preserve my exact facial identity, thick messy voluminous curly black hair and natural beard.
+69. Navy blue shawl, foggy field, calm look. Subject: Young South Asian man with medium-length black messy wavy hair, centre part with fringe falling on forehead, thick dark eyebrows, trimmed mustache and light chin beard, calm thoughtful expression looking to right side. Outfit: Dark navy blue woolen shawl / lohi wrapped around shoulders and chest, with red and orange traditional paisley embroidered border on one side, white clothes underneath face no change.
+70. Create an ultra-photorealistic, spontaneous street photograph captured from a slightly elevated angle, as if casually photographed by a passerby standing on a staircase. SUBJECT & POSE: A strikingly beautiful young adult East Asian woman pauses on a sunlit sidewalk while adjusting the strap of her backpack. Her head is slightly tilted upward, looking directly toward the camera with a naturally surprised, half-smiling, unguarded expression.

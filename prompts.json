@@ -47,5 +47,446 @@
     "category": "Trending",
     "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/7.jpeg",
     "prompt": "High-quality mirror selfie of a young woman with dark hair styled in a messy high bun with soft, curled tendrils framing her face. She is wearing a fuzzy, white mohair-style cropped sweater adorned with a pattern of small, embroidered red hearts. She is paired with light-wash high-waisted denim jeans. She is holding a white modern smartphone, smiling warmly at the mirror. The background is a minimalist, brightly lit room with soft neutral walls and a hint of green indoor plants."
+  },
+  {
+    "docId": "8",
+    "title": "Pixel Art Mirror Selfie",
+    "category": "Mirror Selfie",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/8.jpeg",
+    "prompt": "Use my uploaded photo as the identity reference. Create a realistic mirror selfie wearing an open pink shirt, loose gray jeans, beige cap, black sunglasses, silver chain, and watch. Same pose and pixel-art wall background, warm lighting, DSLR quality, 4K, vertical 9:16. Preserve my face and identity."
+  },
+  {
+    "docId": "9",
+    "title": "Luxury SUV Driver Portrait",
+    "category": "Trending",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/9.jpeg",
+    "prompt": "Create an ultra-realistic 8K cinematic portrait using the uploaded reference photo. Preserve the exact facial identity, hairstyle, beard, and natural skin texture. A stylish young Indian man sitting confidently in the driver's seat of a luxurious black SUV, with the driver-side window open. Wearing a black-and-grey checkered shirt with rolled-up sleeves, black trousers, dark rectangular sunglasses, and a black wristwatch. One hand resting on the steering wheel, the other relaxed near the car door. Thick textured black hair, neatly trimmed beard, confident expression. Beautiful natural daylight, green trees in the background, realistic car reflections, premium lifestyle photography, DSLR quality, sharp facial details, natural colors, ultra-detailed 8K, vertical 9:16 composition. No face change, no distortion, no artificial beauty filter."
+  },
+  {
+    "docId": "10",
+    "title": "Royal Enfield Campus Vibe",
+    "category": "Outdoor",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/10.jpeg",
+    "prompt": "Create an ultra-photorealistic true-to-life DSLR photograph that closely matches the reference image. A young adult Indian woman sitting on and posing with a black Royal Enfield Classic motorcycle outdoors in front of a lush green school/campus entrance. Reproduce the composition, camera perspective, subject proportions, motorcycle placement, background environment and natural lighting as closely as possible."
+  },
+  {
+    "docId": "11",
+    "title": "Acoustic Guitarist Studio",
+    "category": "Aesthetic",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/11.jpeg",
+    "prompt": "Aspect ratio 9:16. Keep the person exactly as shown in the reference image with 100% identical facial features, bone structure, 4K details. A young man with thick dark wavy hair and square sunglasses playing a black acoustic guitar, wearing a light blue and white vertical striped button-down shirt open at the collar and dark grey denim jeans. Seated indoors on a wooden bench, soft natural daylight from the right mixing with warm tungsten light from a woven wall lamp on the left. Medium shot, 50mm lens. Background features a beige wall and textured light teal curtains. Soft lighting, low contrast, casual lifestyle aesthetic, smartphone photography style."
+  },
+  {
+    "docId": "12",
+    "title": "Monochrome 2x2 Photo Collage",
+    "category": "Aesthetic",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/12.jpeg",
+    "prompt": "Create a realistic 4K HD black-and-white 2x2 photo collage using the uploaded girl's photo. Preserve her original face, facial features, identity, and skin tone 100% exactly, with no face changes. Same cute expressions, smiles, winks, and gestures. Long, flowing black hair, delicate top with straps, cute aesthetic poses. High contrast, soft film grain, authentic retro photo booth effect, sharp details, vintage studio photography."
+  },
+  {
+    "docId": "13",
+    "title": "Woodland Tree Trunk Portrait",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/13.jpeg",
+    "prompt": "Use my uploaded personal reference photo as the ONLY identity reference. Preserve the exact same real face, hairstyle, beard, facial proportions, skin tone and identity. The man stands with his back and shoulder close to a large tree trunk in a lush green woodland. One arm is raised and bent with hand resting naturally behind neck, opposite hand casually inside front pocket of oversized relaxed-fit dark blue jeans. Wearing a plain white long-sleeve cotton shirt. Relaxed friendly smile, warm natural sunlight, shallow depth of field, 85mm lens, f/1.8, authentic DSLR RAW appearance, vertical 3:4."
+  },
+  {
+    "docId": "14",
+    "title": "Ethnic Crop Top & Dupatta",
+    "category": "Fashion",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/14.jpeg",
+    "prompt": "Aspect ratio 9:16. Keep the person exactly as shown in the reference image with 100% identical facial features, bone structure, 4K details. Young South Asian woman standing, gently running her left hand through her hair, looking directly at the camera with a gentle closed-mouth smile. Late teens to early twenties, shoulder-length dark brown hair with soft waves, wearing a black sleeveless crop top, black skirt, heavy silver choker necklace, silver earrings, thick silver bangle on right wrist, and a vibrantly patterned embroidered dupatta draped over left shoulder. Dimly lit indoor event setting with warm practical lighting and dark draped fabric backdrop."
+  },
+  {
+    "docId": "15",
+    "title": "Desert Sunset Sports Car",
+    "category": "Trending",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/15.jpeg",
+    "prompt": "Create an ultra-realistic 8K cinematic portrait using the uploaded reference photo. Preserve the exact same face, hairstyle, skin tone, and identity. A stylish young Indian man with messy black hair, neatly trimmed beard, and black sunglasses, wearing a black polo T-shirt, light grey baggy jeans, black-and-white sneakers, and a black wristwatch. He is sitting casually on the rear of a luxurious black sports car, with both legs hanging naturally and a relaxed, confident pose. Beautiful golden sunset over rugged mountains, a scenic desert highway, warm golden-hour lighting, realistic shadows, and a premium cinematic atmosphere. Vertical 3:4 composition, professional DSLR photography, natural skin texture, sharp details, and realistic colors."
+  },
+  {
+    "docId": "16",
+    "title": "Diwali Brass Thali Elegance",
+    "category": "Festive",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/16.jpeg",
+    "prompt": "Use the uploaded image as the exact face and appearance reference. Create an ultra-realistic 8K cinematic festive portrait of the same young Indian woman, preserving her exact facial features, face shape, eyes, eyebrows, nose, lips, hairstyle, skin tone, natural smile and identity. She is wearing a stylish black sleeveless blouse with a beautiful cream-and-black floral long skirt, traditional golden jhumka earrings, maang tikka and multiple golden bangles. Gracefully holding a decorated brass thali filled with glowing diyas and incense sticks. Warm, elegant Diwali celebration background with Lord Ganesha idol softly blurred, glowing candles, diyas, golden fairy lights and subtle marigold decorations. Premium DSLR photography, sharp facial details, realistic fabric texture."
+  },
+  {
+    "docId": "17",
+    "title": "Modern Minimalist Study Room",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/17.jpeg",
+    "prompt": "Ultra-photorealistic 8K cinematic DSLR fashion portrait of a young South Asian man sitting casually on a minimalist black metal-framed chair in a sophisticated modern study room. Strict identity lock: use the uploaded reference photo as the exact facial identity reference. Preserve original face shape, forehead, eyebrows, eyes, nose, lips, jawline, cheeks, skin tone, natural facial asymmetry and exact beard and moustache style. Premium editorial lighting and realistic interior styling."
+  },
+  {
+    "docId": "18",
+    "title": "Bougainvillea Ivory Salwar",
+    "category": "Fashion",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/18.jpeg",
+    "prompt": "A beautiful young woman wearing an elegant ivory-white embroidered salwar suit with golden detailing and a sheer dupatta, long wavy dark hair, traditional statement earrings, gently touching her earring, standing beside vibrant red bougainvillea flowers and a white stone wall, warm golden-hour sunlight, natural shadows, realistic skin texture, candid pose, aesthetic photography, ultra-realistic, HD quality, 4K, medium full-body portrait."
+  },
+  {
+    "docId": "19",
+    "title": "Pastel Doodles Brick Wall",
+    "category": "Aesthetic",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/19.jpeg",
+    "prompt": "A beautiful young Indian woman with long, voluminous, wavy black hair, a small bindi, delicate earrings, and a soft natural smile. She is wearing a green and pink paisley-print kurti with three-quarter sleeves, a pink hair bow, a blue bracelet, and a black wristwatch. Her hands are gently clasped in front of her. She stands against a beige brick wall illuminated by warm golden-hour sunlight, creating beautiful natural shadows. Surrounded by cute pastel pink and white doodles of hearts, smiling clouds, tiny stars, sparkles, and a small peach illustration. Soft, dreamy aesthetic, natural skin texture, realistic facial details, warm cinematic lighting, vertical 9:16 composition."
+  },
+  {
+    "docId": "20",
+    "title": "Night City Bokeh Portrait",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/20.jpeg",
+    "prompt": "Ultra realistic cinematic portrait of a handsome young man smiling and looking sideways at night, messy wavy black hair, well groomed beard, black oversized shirt with open collar, silver ear piercing, layered necklace, warm orange rim lighting on hair, dark moody background with blurred city bokeh lights, shallow depth of field, high contrast, soft skin texture, candid expression, DSLR photography, 85mm lens, f/1.4, sharp focus on face, orange and black color tone, aesthetic Instagram style."
+  },
+  {
+    "docId": "21",
+    "title": "Lavender Floral Saree Daylight",
+    "category": "Fashion",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/21.jpeg",
+    "prompt": "A beautiful young Indian woman posing gracefully outdoors, wearing a lavender-grey floral printed saree with a black sleeveless blouse. Long, voluminous, naturally wavy dark hair cascading over one shoulder, round black sunglasses, elegant silver jhumka earrings, delicate necklace, white bangles and rings. Soft smile, looking sideways, one hand gently holding the saree. Minimal makeup, natural glowing skin. Aesthetic white textured wall and greenery in the background, soft natural daylight, dreamy candid photography, realistic skin texture, DSLR portrait, 85mm lens, shallow depth of field, ultra-realistic 4K HD."
+  },
+  {
+    "docId": "22",
+    "title": "Light Blue Tripod Mirror Selfie",
+    "category": "Mirror Selfie",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/22.jpeg",
+    "prompt": "Create a photorealistic 9:16 mirror selfie of a beautiful young woman with long, thick dark wavy hair, wearing a sheer light-blue outfit and elegant silver teardrop earrings. Her head is slightly tilted, one hand gently touching her neck, with a soft confident expression and subtle pout. A smartphone on a black tripod is visible in the mirror, with a warm beige-grey indoor background. Soft diffused lighting, natural skin tones, realistic hair and fabric, subtle beauty look, high-detail 4K photography."
+  },
+  {
+    "docId": "23",
+    "title": "Shimmering Black Saree Vanity",
+    "category": "Fashion",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/23.jpeg",
+    "prompt": "Ultra-realistic 8K portrait of a young woman in a black sleeveless blouse and shimmering black saree, long wavy brown hair, silver jhumka earrings, and soft makeup. Sitting beside a wooden vanity, resting her chin on one hand with a gentle smile, looking sideways. Mirror with glowing bulbs, pink roses in a glass vase, warm golden lighting, luxurious dressing room, cinematic photography, natural skin texture, sharp details. Preserve original face and identity."
+  },
+  {
+    "docId": "24",
+    "title": "Sky Lantern Dusty Pink Saree",
+    "category": "Festive",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/24.jpeg",
+    "prompt": "Photorealistic cinematic night portrait of a beautiful Indian woman in dusty pink floral embroidered saree with scalloped border. She is standing in 3/4 side profile, looking up and smiling softly, holding a glowing orange sky lantern with both hands above her head. Warm golden string lights bokeh in dark background, soft warm glow on face from lantern, shallow depth of field, 9:16 vertical, ultra-detailed, film look."
+  },
+  {
+    "docId": "25",
+    "title": "Red Tee & Denim Mirror Selfie",
+    "category": "Mirror Selfie",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/25.jpeg",
+    "prompt": "Create an ultra-realistic 4K HD mirror selfie using the uploaded girl's photo. Preserve her original face, facial features, identity, and skin tone 100% exactly, with absolutely no face changes. She is wearing a bright red fitted half-sleeve T-shirt and blue denim jeans, holding a pink iPhone with both hands. Long, beautiful black hair, cute natural smile, elegant pose. A modern aesthetic room with a wooden wall, warm LED lighting, and a small green plant. Professional iPhone photography, soft natural lighting, realistic skin texture, sharp details."
+  },
+  {
+    "docId": "26",
+    "title": "Desert Sun Gold Sunglasses",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/26.jpeg",
+    "prompt": "A close-up portrait of a young man with thick, messy dark brown hair swept upwards and a well-groomed beard and mustache. He is wearing stylish square sunglasses featuring a dark tint and thin gold metal frames. His outfit consists of an open, crisp white collared shirt with subtle embroidery on the chest. He poses with a serious, confident expression, tilting his head slightly back. The background is a soft, out-of-focus sandy desert landscape under bright, natural sunlight, creating a warm, golden-hour aesthetic."
+  },
+  {
+    "docId": "27",
+    "title": "Mustard Kurta Fairy Lights",
+    "category": "Festive",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/27.jpeg",
+    "prompt": "Use the uploaded image as the exact face and appearance reference. Create an ultra-realistic 8K full-body cinematic portrait of the same young Indian man, preserving his exact facial features, face shape, hairstyle, skin tone, eyes, eyebrows, nose, lips, jawline, beard, natural expression, body proportions and identity. The man is wearing an elegant mustard/golden traditional Indian kurta with a matching tailored long blazer/coat, and stylish black rectangular sunglasses. Standing confidently in front of dense hanging warm-white golden string lights creating a luxurious festive atmosphere, with strong cinematic golden bokeh, glowing circular light orbs, realistic depth and soft light trails."
+  },
+  {
+    "docId": "28",
+    "title": "Knitted Pink Sweater Garden",
+    "category": "Outdoor",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/28.jpeg",
+    "prompt": "Create an ultra-realistic 4K photograph using the uploaded person's exact original face and identity. Recreate the reference photo: pink knitted sweater, white wide-leg trousers, white sneakers, long open hairstyle, sitting pose with one hand supporting cheek and other resting on knee. Lush green garden background, natural iPhone photography, realistic skin texture, sharp details, no beauty filter."
+  },
+  {
+    "docId": "29",
+    "title": "Cherry Blossoms Floral Suit",
+    "category": "Aesthetic",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/29.jpeg",
+    "prompt": "Create an ultra-realistic 4K portrait using my uploaded photo. Preserve my exact original face, facial features, skin tone and identity. Beautiful white floral suit with a bright pink dupatta, matching bangles and elegant traditional earrings. Long, flowing waves hairstyle. Posing gracefully with one hand touching hair, looking slightly sideways with a gentle smile. Surrounded by a circular frame of pink cherry blossoms and realistic pink butterflies, with a soft dreamy garden background. Professional DSLR photography, natural skin texture, soft lighting."
+  },
+  {
+    "docId": "30",
+    "title": "Sunset Music Therapy",
+    "category": "Aesthetic",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/30.jpeg",
+    "prompt": "Create an ultra-realistic, cinematic, moody sunset music poster (vertical 9:16). A young man with messy curly dark hair and light beard wearing over-ear headphones and a black hoodie, head tilted slightly up with eyes peacefully closed, feeling the music. Golden hour sunset sky background with soft glowing warm clouds. Cinematic lighting, soft rim light on hair, atmospheric depth, 8K Ultra HD quality."
+  },
+  {
+    "docId": "31",
+    "title": "Olive Green Saree Diya Flame",
+    "category": "Festive",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/31.jpeg",
+    "prompt": "A beautiful young Indian woman wearing an elegant traditional dark olive-green saree, holding a glowing clay diya gently with both hands. Her face illuminated by the warm golden light of the diya, peaceful expression, looking down at the flame, long flowing black hair, small black bindi, traditional golden jhumka earrings, subtle makeup, cinematic low-key lighting, deep black background, ultra-realistic photography, 4K HD, dramatic shadows, warm festive aesthetic."
+  },
+  {
+    "docId": "32",
+    "title": "Champagne Gold Diwali Diya",
+    "category": "Festive",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/32.jpeg",
+    "prompt": "A beautiful young Indian woman wearing a luxurious champagne-golden embroidered saree with matching blouse, traditional gold jewellery, elegant necklace, jhumkas, bangles, tiny black bindi and delicate nose ring. Long, voluminous wavy black hair cascading over one shoulder. Sitting gracefully while lighting a traditional clay diya with a matchstick, looking down at the flame with a soft smile. Beautiful Diwali background with glowing diyas, warm golden fairy lights and dreamy bokeh. Cinematic warm lighting, DSLR portrait photography, realistic skin texture, ultra-realistic 4K HD."
+  },
+  {
+    "docId": "33",
+    "title": "Rooftop Sky Lantern Festival",
+    "category": "Festive",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/33.jpeg",
+    "prompt": "Use the uploaded photo as the face reference and keep the face exactly the same. A handsome young man standing on a rooftop during Diwali evening, holding a glowing sky lantern in his hands. The sky is filled with floating lanterns creating a warm, festive atmosphere. The man wears a mustard-yellow kurta. Warm lighting highlights his face, giving a cinematic, dreamy Diwali vibe. The rooftop is decorated with string lights, and the background shows a softly lit city skyline under a twilight sky."
+  },
+  {
+    "docId": "34",
+    "title": "Wavy LED Mirror Saree Selfie",
+    "category": "Mirror Selfie",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/34.jpeg",
+    "prompt": "Create a realistic full-body mirror selfie of a beautiful young Indian girl wearing a light blue saree, standing in front of a stylish wavy mirror with beautiful blue LED lighting around it. Keep the cozy bedroom background, plants, bed, and warm lighting. One hand rests on her waist while the other holds a smartphone. Ultra-realistic, sharp details, natural face, full zoom out."
+  },
+  {
+    "docId": "35",
+    "title": "Bougainvillea Embroidered Kurti",
+    "category": "Outdoor",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/35.jpeg",
+    "prompt": "A medium shot of a young woman with long, dark hair standing outdoors in front of a dense green bush with clusters of dark red bougainvillea flowers. She is wearing an off-white cotton kurti featuring black traditional ethnic embroidery on the front panel and patterned sleeves. Captured candidly, looking away to the side, with her right hand raised to partially block her face. Thin silver metallic bangle on her wrist, muted beige wall background behind the flowers, warm natural daylight, sharp details."
+  },
+  {
+    "docId": "36",
+    "title": "Blue Floral Lace Kurti",
+    "category": "Fashion",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/36.jpeg",
+    "prompt": "Create an image featuring a young woman standing outdoors and posing confidently for a portrait. She is wearing a deep blue long-sleeved kurta embellished with small white floral patterns throughout. The square neckline and sleeve cuffs are detailed with delicate white lace trimming. Her long, dark hair is styled naturally, falling over her shoulders with loose bangs sweeping across her forehead. She wears a subtle gold chain necklace and a light-colored beaded bracelet on her wrist. Soft natural outdoor lighting, authentic skin texture."
+  },
+  {
+    "docId": "37",
+    "title": "Tropical Patio Lounge Sofa",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/37.jpeg",
+    "prompt": "Create a highly realistic, professional 3:4 portrait photograph of the same young South Asian man seated confidently on a modern dark woven-rattan outdoor lounge sofa in a luxurious tropical patio. Relaxed, stylish cross-legged pose. Natural lush greenery background, warm ambient daylight, crisp focus on face, authentic skin tones, high-end editorial lifestyle photography."
+  },
+  {
+    "docId": "38",
+    "title": "Pill Mirror LED Bathroom Selfie",
+    "category": "Mirror Selfie",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/38.jpeg",
+    "prompt": "Use the attached reference image and keep the person's face, facial features, and identity exactly the same. Create a premium 9:16 mirror selfie of a young woman in a modern bathroom. A tall pill-shaped mirror with a thin black frame glows with a warm LED halo against slate-grey microcement walls. A walnut wood panel and a black rain shower are visible in the reflection. Elegant casual outfit, natural confident expression, soft diffused ambient lighting, 4K resolution."
+  },
+  {
+    "docId": "39",
+    "title": "Crimson Oil Painting Vest",
+    "category": "Aesthetic",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/39.jpeg",
+    "prompt": "Create a dark, cinematic digital oil-painting portrait of a young man against a deep crimson-red textured background, vertical 3:4 aspect ratio. The man has messy, wavy black hair and is wearing a black three-piece suit vest, a crisp white collared shirt, a slim black tie, and classic round black sunglasses. Strong contrast, moody low-key studio lighting, commanding noir editorial aesthetic."
+  },
+  {
+    "docId": "40",
+    "title": "Maroon Dupatta Sunlight Smile",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/40.jpeg",
+    "prompt": "Use my uploaded reference image ONLY as the identity source. The person must remain fully recognizable. An ultra-realistic portrait of a young South Asian woman in her early 20s with a warm, radiant smiling expression and gentle eyes, captured from a medium close-up angle with a slight head tilt to the side. Dark brown, voluminous layered hair falling softly around shoulders, strands gently blowing across her face. Natural skin texture, delicate jawline, joyful open-mouthed smile showing neat teeth. Wearing a white inner top with a rich maroon patterned dupatta draped over shoulders, delicate silver oxidised choker necklace and matching small jhumka earrings. Right hand raised near hair. Soft-focus outdoor setting with warm natural sunlight, vertical 4:5, 8K UHD."
+  },
+  {
+    "docId": "41",
+    "title": "Linen Minimalist Wooden Chair",
+    "category": "Aesthetic",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/41.jpeg",
+    "prompt": "Surreal fine-art editorial photograph of a young Indian man sitting on a dark wooden chair tilted at a dynamic angle, head bowed and one hand resting at his collar, in quiet contemplation. Messy dark curly hair falling over his eyes, short dark beard, black leather band on his wrist. Wearing a black textured long-sleeve shirt, loose cream linen wide-leg trousers with natural creases and black leather derby shoes. Moody gallery lighting, high dynamic range."
+  },
+  {
+    "docId": "42",
+    "title": "Deep Red Saree Candlelight",
+    "category": "Festive",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/42.jpeg",
+    "prompt": "A mysterious young woman in a flowing deep red traditional saree photographed from behind and slightly side profile, holding a glowing oil lamp (diya) in her hands in a dark room. Warm golden candlelight softly illuminates her face, fingers, and hair, creating dramatic shadows against a black background. She wears large ornate silver jhumka earrings, delicate hair jewelry chains draped across her hair, red bangles, and elegant rings. Long silky dark hair cascades down her back, cinematic low-key photography."
+  },
+  {
+    "docId": "43",
+    "title": "Black Kurta Oval Mirror Selfie",
+    "category": "Mirror Selfie",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/43.jpeg",
+    "prompt": "Create an ultra-realistic 4K full-body mirror selfie using the uploaded person's exact face and identity, preserving facial features 100% unchanged. Recreate the stylish pose: one hand holding a smartphone in front of the mirror, other hand inside pocket, legs crossed naturally. Wearing a premium black embroidered kurta, black trousers, black loafers, silver wristwatch and stylish black sunglasses. Background features a large artistic oval-shaped mirror in an upscale interior, warm lighting, sharp details."
+  },
+  {
+    "docId": "44",
+    "title": "3D Framed Wall Art Portrait",
+    "category": "Aesthetic",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/44.jpeg",
+    "prompt": "Turn the uploaded photograph into an ultra-realistic 3D framed artwork, mounted on a warm beige textured wall in a modern luxury apartment. The frame has subtle drop shadows and realistic depth, with warm soft spotlight illumination. Subject preserved with exact original facial features and natural expression, crisp museum gallery aesthetic."
+  },
+  {
+    "docId": "45",
+    "title": "Golden Hour Balcony Overlook",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/45.jpeg",
+    "prompt": "Use my uploaded photo as face reference. Keep the face exactly the same as the reference, 100% face match. A handsome young man standing casually on a high-rise balcony during golden hour sunset, leaning against the glass railing. Wearing a casual linen shirt with rolled-up sleeves, silver watch, messy textured hair catching the warm sunlight. Soft city skyline blur in the background, warm cinematic colors, sharp facial details, 4K resolution."
+  },
+  {
+    "docId": "46",
+    "title": "Chocolate Suede Jacket Studio",
+    "category": "Fashion",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/46.jpeg",
+    "prompt": "Create an ultra-realistic 8K HD cinematic fashion portrait of the same young South Asian man from the uploaded reference photograph. Strict face identity preservation. Thick, messy, naturally curly black hair with voluminous curls falling over forehead. Wearing a premium oversized dark chocolate-brown suede leather jacket with wide collar and visible zipper over a plain black T-shirt, black rectangular sunglasses and a small silver hoop earring. Three-quarter side pose, head tilted upward looking confidently toward camera. Plain warm beige-grey studio wall with dramatic subject shadow, moody low-key lighting, 85mm portrait lens, vertical 9:16."
+  },
+  {
+    "docId": "47",
+    "title": "Chhath Puja Holy Arghya",
+    "category": "Festive",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/47.jpeg",
+    "prompt": "Ultra-realistic 8K festive portrait of a beautiful young Indian woman standing waist-deep in the holy Ganges river during Chhath Puja at golden hour sunset. She holds a traditional woven bamboo soop (basket) offering with coconut, fruits, sugarcane, and a burning clay diya. She wears an auspicious yellow and red bordered traditional saree, red and gold bangles, golden jhumkas, and a long vermilion (sindoor) line extending up her forehead to hairline. Soft warm golden sunlight illuminating the rippling water surface, ghats and boats in soft bokeh background, peaceful devotional expression, photorealistic DSLR photography, cinematic depth of field."
+  },
+  {
+    "docId": "48",
+    "title": "Birthday Bouquet Mirror Selfie",
+    "category": "Mirror Selfie",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/48.jpeg",
+    "prompt": "Ultra-realistic mirror selfie of a young Indian woman posing slightly sideways while holding a black smartphone and a pastel pink rose bouquet. She wears an elegant cream embroidered Anarkali-style outfit with sheer dupatta, puff sleeves, delicate necklace, bracelet, watch and floral ring. Long flowing black hair, gentle smile, brown eyes, natural makeup, cozy beige bedroom, birthday cake, warm lamp glow, cinematic lifestyle photography, shallow depth."
+  },
+  {
+    "docId": "49",
+    "title": "Curly Hair Moody Film Grain",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/49.jpeg",
+    "prompt": "A moody, cinematic portrait photo of a young man with curly black hair, wearing black sunglasses and a black sweater, standing sideways with a slight turn towards the camera, maintaining a confident, calm and serious expression. Plain wall background with soft shadow, vintage film grain effect, warm desaturated tones, low saturation, subtle blurred texture, soft side room lighting, shallow depth of field, minimal composition, ultra detailed, photorealistic editorial photography."
+  },
+  {
+    "docId": "50",
+    "title": "Dusty Rose Candlelight Dinner",
+    "category": "Aesthetic",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/50.jpeg",
+    "prompt": "Preserve the exact same face, facial features, skin tone, eyes, nose, lips, and natural expression. Wearing an elegant dusty-rose/pink embroidered traditional outfit with delicate floral detailing and a small pendant necklace. Long dark hair falling naturally around shoulders. Resting chin gently on one hand while looking slightly toward the left with a soft, calm expression. Warm golden candlelight atmosphere, soft shadows, cinematic low-key lighting, vase of red roses in foreground, scattered rose petals, glowing candle on table, 8K ultra-detailed quality."
+  },
+  {
+    "docId": "51",
+    "title": "Mint Green Saree Garden Pose",
+    "category": "Fashion",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/51.jpeg",
+    "prompt": "Create an ultra-realistic 4K HD portrait using the uploaded girl's photo. Preserve her original face, identity, and facial features 100% unchanged. She is wearing a beautiful mint-green traditional saree with elegant embroidery, large golden jhumka earrings, and long wavy black hair. Standing with her back slightly turned, looking over her shoulder with a soft smile. Beautiful green garden background, natural sunlight, dreamy bokeh effect, professional DSLR photography, realistic skin texture, cinematic lighting, sharp focus."
+  },
+  {
+    "docId": "52",
+    "title": "Hibiscus Dreamy Close-Up",
+    "category": "Aesthetic",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/52.jpeg",
+    "prompt": "A dreamy close-up portrait of a beautiful young woman with long, dark, shiny hair, eyes gently closed with a soft peaceful smile. A large white hibiscus flower with a red center tucked behind her ear. She has glowing dewy skin, soft peachy blush, glossy pink lips, and natural soft glam makeup. She is wearing a delicate cream-colored lace spaghetti-strap top and a tiny sparkling earring. Soft natural morning light, cinematic pastel tones, ultra-detailed."
+  },
+  {
+    "docId": "53",
+    "title": "Brown Checkered Golden Hour",
+    "category": "Fashion",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/53.jpeg",
+    "prompt": "Create an ultra-realistic 4K HD cinematic portrait of a stylish young man. Messy voluminous wavy dark-brown hair, neatly trimmed beard, black rectangular luxury sunglasses, small diamond stud earring. Wearing a premium brown designer checkered shirt with an open collar. Serious attitude, looking sideways with a confident expression. Beautiful dark blurred outdoor background, strong warm golden sunlight coming from upper left, natural lens flare, cinematic shadows and rich golden-brown color grading. Authentic DSLR photography, realistic skin texture."
+  },
+  {
+    "docId": "54",
+    "title": "Sunflower Smile Block-Print Dupatta",
+    "category": "Outdoor",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/54.jpeg",
+    "prompt": "A professional outdoor portrait photograph of a woman with long, straight, dark hair, shot with a shallow depth of field and a warm filmic color grade. Framed from the waist up in a medium close-up, looking directly into the camera with a warm, genuine smile. Her head is tilted affectionately to her right, resting her chin gently against her lightly closed right fist. Small black bindi, soft eyeliner, authentic warm skin tones. In her left hand, she holds a single vibrant yellow sunflower wrapped in clear cellophane. Wearing a white outfit layered with a black-and-white block-print floral dupatta draped over her shoulders, delicate lace trim on cuffs."
+  },
+  {
+    "docId": "55",
+    "title": "Wavy Hair Courtyard Portrait",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/55.jpeg",
+    "prompt": "A highly realistic, ultra-detailed cinematic portrait of a young Indian man standing casually outdoors in a beautiful garden courtyard. Thick, voluminous, naturally wavy dark brown hair styled in a fluffy layered hairstyle, youthful clean-shaven face, and a calm, confident expression while looking directly at the camera. Soft natural lighting, subtle background bokeh, sharp details."
+  },
+  {
+    "docId": "56",
+    "title": "Soft Pink Saree Studio",
+    "category": "Fashion",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/56.jpeg",
+    "prompt": "Young Indian girl posing indoors against a soft pink background, wearing a light pink saree with delicate floral embroidery near the border. Long straight dark hair, small bindi on forehead, natural glowing skin, subtle makeup with light pink lipstick, expressive eyes with eyeliner. Wearing a smartwatch with a golden strap, small earrings, and a simple necklace. Looking slightly to the side with a calm and innocent expression. Soft studio portrait lighting, natural skin texture, 4K quality."
+  },
+  {
+    "docId": "57",
+    "title": "Oversized Blazer Motion Blur",
+    "category": "Fashion",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/57.jpeg",
+    "prompt": "A cinematic, ultra-realistic fashion portrait of a handsome young man with thick, voluminous, naturally wavy dark hair, a subtle moustache and light stubble, wearing stylish transparent-frame black sunglasses. He is dressed in a sophisticated black oversized blazer over an unbuttoned white dress shirt, with a loosely hanging black tie and a minimalist silver pendant necklace. Gazing confidently into the distance with a calm, charismatic expression. Dynamic urban background with horizontal motion blur, warm golden-hour sunlight, luxury menswear campaign aesthetic, 85mm portrait lens, 8K quality."
+  },
+  {
+    "docId": "58",
+    "title": "Ivory Magenta Embroidered Saree",
+    "category": "Fashion",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/58.jpeg",
+    "prompt": "Ultra-realistic portrait of a young South Asian woman wearing an ivory saree with rich magenta floral embroidery and matching blouse, long smooth silky black hair, golden jhumka earrings, subtle bindi, gentle smile with downcast eyes, one hand touching her neck, beautiful blurred green garden background, soft natural lighting, DSLR photography, 4K."
+  },
+  {
+    "docId": "59",
+    "title": "Bright Yellow Sheer Saree Bench",
+    "category": "Outdoor",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/59.jpeg",
+    "prompt": "Create an image of a woman outdoors, sitting on a bench in a natural setting. She is wearing a bright yellow saree made of a sheer, lightweight fabric decorated with blue scalloped edges along its borders and floral embroidery with blue and yellow flower designs and green leaves. The fabric gracefully drapes over the bench and cascades down toward the ground. Long, dark hair hanging down over her shoulder and back, soft natural ambient daylight, cinematic nature portrait."
+  },
+  {
+    "docId": "60",
+    "title": "Kids Oversized Blue Shirt Selfie",
+    "category": "Trending",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/60.jpeg",
+    "prompt": "Premium ultra-realistic 8K vertical 2:3 portrait of an adorable 6-year-old Indian boy, preserving cute round cheeks, expressive dark-brown eyes, fluffy voluminous black hair and innocent natural smile. Wearing an oversized light-blue full-sleeve shirt, relaxed black cargo pants, clean white sneakers and a simple child-safe smartwatch. Full-body mirror selfie holding a smartphone in one hand, bright modern room background."
+  },
+  {
+    "docId": "61",
+    "title": "Night SUV Front Grille Pose",
+    "category": "Trending",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/61.jpeg",
+    "prompt": "Use the uploaded person's photo. Preserve original face and identity exactly. Create an ultra-realistic full-body 4K night portrait of the person standing confidently in front of a luxurious glossy black SUV. Light blue premium shirt, black formal trousers, white sneakers and stylish wristwatch. One hand resting on the front grille and the other in the pocket. Happy, confident smile, looking directly into the camera lens. Complete front of the SUV visible with glowing headlights and amber indicator lights. Urban night background with decorative street lights, realistic reflections, vertical 4:5."
+  },
+  {
+    "docId": "62",
+    "title": "Bridal Silk Saree Jasmine Bun",
+    "category": "Festive",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/62.jpeg",
+    "prompt": "Create an ultra-realistic 8K cinematic portrait of a beautiful young Indian woman wearing a luxurious golden-beige silk saree with intricate gold embroidery and a deep maroon velvet blouse with heavy golden embroidery. Her black hair is styled in a traditional low bun decorated with fresh white jasmine flowers. She wears elegant gold bridal jewellery, a maang tikka, matching earrings, a delicate necklace, and maroon and gold bangles. Small black bindi, beautiful mehndi on her hand. She gently touches her ear while looking over her shoulder with a sweet natural smile. Warm golden wedding lights, dreamy golden bokeh background, 8K UHD quality."
+  },
+  {
+    "docId": "63",
+    "title": "Balcony Railing Rolled Sleeves",
+    "category": "Trending",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/63.jpeg",
+    "prompt": "Stylish young man leaning confidently on a black metal railing, wearing a crisp white shirt with rolled sleeves and baggy light blue denim jeans, square sunglasses. Voluminous, well-styled hair, shot in soft natural daylight against a grey concrete wall, creating a clean, urban minimalist aesthetic. High-fashion editorial vibe, realistic fabric texture, sharp details."
+  },
+  {
+    "docId": "64",
+    "title": "Black Chikankari Mirror Selfie",
+    "category": "Mirror Selfie",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/64.jpeg",
+    "prompt": "Ultra-photorealistic 8K traditional Indian woman mirror selfie, vertical 9:16, realistic smartphone photography. STRICT FACE IDENTITY LOCK: Preserve the exact recognizable facial identity of the adult Indian woman from the uploaded face reference, including natural skin tone, facial structure, eyes, nose, lips, jawline and realistic body proportions. Wearing an elegant black chikankari embroidered kurti with intricate white floral thread work, matching black dupatta with delicate white floral embroidery, white shoulder bag with gold chain strap, silver oxidised jhumka earrings, delicate gold necklace, red nail polish. Taking a mirror selfie holding a smartphone in an aesthetic brightly-lit modern room. Sharp focus, natural skin texture, authentic lifestyle lighting."
+  },
+  {
+    "docId": "65",
+    "title": "Monochrome Studio Spotlight",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/65.jpeg",
+    "prompt": "Cinematic black-and-white portrait of a young man sitting on a simple wooden chair in a dark studio. A single dramatic spotlight from the top-left corner shines down, creating a strong beam of light and deep shadows around him. The man is wearing a black shirt, slightly leaning forward, looking down at a smartphone in his hands. His expression is calm, focused, and slightly introspective. The lighting highlights his face and upper body while the rest fades into darkness. High contrast monochrome photography, sharp textures, moody film grain, 8K ultra HD."
+  },
+  {
+    "docId": "66",
+    "title": "Sunflower Sunlight Candid",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/66.jpeg",
+    "prompt": "A professional outdoor portrait photograph of a woman with long, straight, dark hair, shot with a shallow depth of field and a warm filmic color grade. Framed from the waist up in a medium close-up, looking directly into the camera with a warm, genuine smile. Her head is tilted affectionately to her right, resting her chin gently against her lightly closed right fist. Small black bindi, soft eyeliner, authentic warm skin tones. In her left hand, she holds a single vibrant yellow sunflower wrapped in clear cellophane. Wearing a white outfit layered with a black-and-white block-print floral dupatta draped over her shoulders, delicate lace trim on cuffs."
+  },
+  {
+    "docId": "67",
+    "title": "Black Embroidered Saree Elegance",
+    "category": "Festive",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/67.jpeg",
+    "prompt": "Use my uploaded photo. Keep my face 100% identical, with no changes to facial features or identity. Create a realistic 4K portrait of a beautiful young woman wearing an elegant black embroidered saree, long wavy black hair, silver earrings, black bangles, and mehndi on hands. Standing in a stylish pose with hands together, gentle smile, navy blue and warm terracotta background, soft cinematic lighting, professional DSLR photography, natural skin texture, ultra-realistic details."
+  },
+  {
+    "docId": "68",
+    "title": "Car Window Curly Hair B&W",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/68.jpeg",
+    "prompt": "Use my uploaded face photo as the ONLY identity reference. Recreate the same ultra-realistic 9:16 black-and-white portrait of me leaning out of an open car window, wearing a black open-collar shirt and black rectangular sunglasses. Head turned sideways, looking down with a calm expression. Preserve my exact facial identity, thick messy voluminous curly black hair and natural beard. Cinematic black-and-white photography, sharp textures, authentic grain."
+  },
+  {
+    "docId": "69",
+    "title": "Misty Field Navy Blue Shawl",
+    "category": "Outdoor",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/69.jpeg",
+    "prompt": "Subject: Young South Asian man with medium-length black messy wavy hair, centre part with fringe falling on forehead, thick dark eyebrows, trimmed mustache and light beard, calm thoughtful expression looking to right side. Wearing dark sunglasses and a dark navy blue woolen shawl / lohi wrapped around shoulders and chest, with traditional red and orange embroidered paisley border over white clothes underneath. Leaning against a pole in an open misty, foggy field in early morning, soft diffused daylight, cinematic rustic atmosphere."
+  },
+  {
+    "docId": "70",
+    "title": "Staircase Street Candid",
+    "category": "Outdoor",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/70.jpeg",
+    "prompt": "Create an ultra-photorealistic, spontaneous street photograph captured from a slightly elevated angle on an outdoor staircase. A beautiful young South Asian woman pauses on a sunlit sidewalk while adjusting the strap of her black backpack, looking up towards the camera with a naturally charming, half-smiling expression. Long dark wavy hair, wearing a pastel pink kurti with a floral patterned sheer dupatta draped across one shoulder and a white beaded pearl necklace. Soft natural dappled sunlight through tree leaves, realistic urban street background, 4K DSLR quality."
   }
 ]
