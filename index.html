@@ -1,0 +1,1101 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src https://api.github.com">
+  <title>Top Prompt Admin</title>
+  <style>
+    :root {
+      --bg: #f4f4f5;
+      --card: #fff;
+      --text: #18181b;
+      --muted: #71717a;
+      --line: #e4e4e7;
+      --btn: #18181b;
+      --btnt: #fff;
+      --err: #dc2626;
+      --ok: #15803d
+    }
+
+    @media (prefers-color-scheme:dark) {
+      :root {
+        --bg: #0f0f11;
+        --card: #1b1b1f;
+        --text: #f4f4f5;
+        --muted: #a1a1aa;
+        --line: #2e2e34;
+        --btn: #f4f4f5;
+        --btnt: #111;
+        --err: #f87171;
+        --ok: #4ade80
+      }
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    [hidden] {
+      display: none !important
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.45 system-ui, sans-serif
+    }
+
+    header,
+    main {
+      max-width: 620px;
+      margin: 0 auto;
+      padding: 12px 16px
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center
+    }
+
+    h1 {
+      font-size: 18px;
+      margin: 0
+    }
+
+    main {
+      padding-bottom: 90px
+    }
+
+    button,
+    input,
+    textarea,
+    select {
+      font: inherit;
+      color: inherit
+    }
+
+    button {
+      cursor: pointer;
+      border: 1px solid var(--line);
+      background: var(--card);
+      border-radius: 10px;
+      padding: 8px 14px
+    }
+
+    button:disabled {
+      opacity: .5;
+      cursor: default
+    }
+
+    .primary {
+      background: var(--btn);
+      color: var(--btnt);
+      border-color: var(--btn);
+      font-weight: 600
+    }
+
+    #gear {
+      width: 42px;
+      height: 42px;
+      padding: 9px;
+      position: relative
+    }
+
+    #gear.need::after {
+      content: "";
+      position: absolute;
+      top: 5px;
+      right: 5px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--err)
+    }
+
+    input[type=text],
+    input[type=password],
+    textarea {
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 12px
+    }
+
+    textarea {
+      min-height: 140px;
+      resize: vertical
+    }
+
+    label,
+    .label {
+      display: block;
+      font-weight: 600;
+      margin: 16px 0 6px
+    }
+
+    small,
+    .muted {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 13px
+    }
+
+    fieldset {
+      border: 0;
+      margin: 0;
+      padding: 0;
+      min-width: 0
+    }
+
+    #drop {
+      border: 2px dashed var(--line);
+      border-radius: 14px;
+      background: var(--card);
+      padding: 34px 16px;
+      text-align: center;
+      cursor: pointer
+    }
+
+    #drop.over {
+      border-color: var(--text)
+    }
+
+    .row {
+      display: flex;
+      gap: 8px;
+      align-items: center
+    }
+
+    .between {
+      justify-content: space-between
+    }
+
+    #stage {
+      position: relative;
+      margin: 12px auto 0;
+      width: fit-content;
+      max-width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      user-select: none
+    }
+
+    #stage img {
+      display: block;
+      max-width: 100%;
+      max-height: 70vh
+    }
+
+    #after {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%
+    }
+
+    #cmp {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      opacity: 0;
+      cursor: ew-resize;
+      touch-action: pan-y
+    }
+
+    #line {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      margin-left: -1px;
+      background: #fff;
+      box-shadow: 0 0 4px #000;
+      pointer-events: none
+    }
+
+    #line::after {
+      content: "\2194";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #fff;
+      color: #111;
+      border-radius: 50%;
+      width: 32px;
+      height: 32px;
+      display: grid;
+      place-items: center
+    }
+
+    .tag {
+      position: absolute;
+      top: 8px;
+      background: #000a;
+      color: #fff;
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 8px;
+      pointer-events: none
+    }
+
+    .switch {
+      appearance: none;
+      width: 44px;
+      height: 24px;
+      border-radius: 12px;
+      background: var(--line);
+      position: relative;
+      cursor: pointer;
+      margin: 0;
+      flex: none
+    }
+
+    .switch::after {
+      content: "";
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #fff;
+      top: 3px;
+      left: 3px;
+      box-shadow: 0 1px 3px #0006;
+      transition: .15s
+    }
+
+    .switch:checked {
+      background: #16a34a
+    }
+
+    .switch:checked::after {
+      left: 23px
+    }
+
+    #chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px
+    }
+
+    .chip {
+      border-radius: 20px;
+      padding: 5px 13px
+    }
+
+    .chip.on {
+      background: var(--btn);
+      color: var(--btnt);
+      border-color: var(--btn)
+    }
+
+    #url {
+      color: var(--muted);
+      font-size: 13px
+    }
+
+    #bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: var(--bg);
+      border-top: 1px solid var(--line);
+      padding: 10px 16px
+    }
+
+    #bar>div {
+      max-width: 588px;
+      margin: 0 auto
+    }
+
+    #bar .row {
+      align-items: stretch
+    }
+
+    #cartBtn {
+      position: relative;
+      width: 56px;
+      flex: none;
+      display: grid;
+      place-items: center;
+      padding: 0
+    }
+
+    #badge {
+      position: absolute;
+      top: -7px;
+      right: -7px;
+      min-width: 21px;
+      height: 21px;
+      padding: 0 5px;
+      border-radius: 11px;
+      background: var(--err);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 21px
+    }
+
+    #add {
+      flex: 1;
+      padding: 12px
+    }
+
+    #cancelEdit {
+      flex: none
+    }
+
+    #publish {
+      width: 100%;
+      padding: 12px
+    }
+
+    #cart {
+      max-height: calc(100% - 24px)
+    }
+
+    #cartList {
+      list-style: none;
+      margin: 12px 0;
+      padding: 0;
+      max-height: 55vh;
+      overflow: auto
+    }
+
+    #cartList li {
+      display: flex;
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px;
+      margin-bottom: 8px
+    }
+
+    #cartList img {
+      width: 58px;
+      height: 72px;
+      object-fit: cover;
+      border-radius: 6px;
+      flex: none
+    }
+
+    #cartList .meta {
+      flex: 1;
+      min-width: 0
+    }
+
+    #cartList .name {
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis
+    }
+
+    #cartList button {
+      padding: 3px 10px;
+      font-size: 13px;
+      margin: 6px 6px 0 0
+    }
+
+    #cartStatus:empty {
+      display: none
+    }
+
+    #status,
+    #cartStatus {
+      margin: 0 0 6px;
+      font-size: 13px;
+      text-align: center;
+      overflow-wrap: anywhere
+    }
+
+    #status:empty {
+      display: none
+    }
+
+    #cartStatus {
+      overflow-wrap: anywhere;
+      font-size: 13px
+    }
+
+    .err {
+      color: var(--err)
+    }
+
+    .ok {
+      color: var(--ok)
+    }
+
+    dialog {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--bg);
+      color: var(--text);
+      width: min(440px, calc(100% - 24px));
+      padding: 18px
+    }
+
+    dialog::backdrop {
+      background: #0008
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Top Prompt Admin</h1>
+    <button id="gear" type="button" aria-label="Settings" title="Settings">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round">
+        <circle cx="12" cy="12" r="3" />
+        <circle cx="12" cy="12" r="7" />
+        <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.100 2.100M4.9 19.100 7 17M17 7l2.100-2.100" />
+      </svg>
+    </button>
+  </header>
+
+  <main>
+    <fieldset id="form">
+      <div id="drop" tabindex="0" role="button">
+        <b>Drop image here</b><br><small>or select (JPG, PNG, WebP)</small>
+      </div>
+      <input id="file" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+
+      <div id="preview" hidden>
+        <div id="stage">
+          <img id="before" alt="Original image">
+          <img id="after" alt="Compressed image" hidden>
+          <div id="cmpUi" hidden>
+            <div id="line"></div>
+            <span class="tag" style="left:8px">Original</span>
+            <span class="tag" style="right:8px">Compressed</span>
+            <input id="cmp" type="range" min="0" max="100" value="50" aria-label="Compare original and compressed">
+          </div>
+        </div>
+        <div class="row between" style="margin-top:8px">
+          <small id="info"></small>
+          <button id="change" type="button">Change image</button>
+        </div>
+        <div class="row between" style="margin-top:12px">
+          <label for="compress" style="margin:0">Compress image</label>
+          <input id="compress" class="switch" type="checkbox">
+        </div>
+        <div id="qualityBox" hidden>
+          <label for="quality">Quality <small id="qv"></small></label>
+          <input id="quality" type="range" min="50" max="95" value="85" style="width:100%">
+        </div>
+      </div>
+
+      <label for="title">Title <small>(optional)</small></label>
+      <input id="title" type="text" autocomplete="off">
+
+      <div class="row between" style="margin:16px 0 6px">
+        <label for="prompt" style="margin:0">Prompt <span class="err">*</span></label>
+        <button id="paste" type="button">Paste</button>
+      </div>
+      <textarea id="prompt" required></textarea>
+
+      <div class="label">Category <span class="err">*</span> <small>(ek ya zyada; pehli wali main category)</small>
+      </div>
+      <div id="chips"></div>
+      <div class="row">
+        <input id="newCat" type="text" placeholder="New category" autocomplete="off">
+        <button id="addCat" type="button">Add</button>
+      </div>
+
+      <label for="docId">Doc ID <small>(auto)</small></label>
+      <input id="docId" type="text" inputmode="numeric" autocomplete="off">
+
+      <label for="url">Image URL <small>(auto)</small></label>
+      <input id="url" type="text" readonly>
+    </fieldset>
+  </main>
+
+  <div id="bar">
+    <div>
+      <p id="status" role="status"></p>
+      <div class="row">
+        <button id="cartBtn" type="button" aria-label="Cart">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h3l2.500 12h11L21 7H6" />
+            <circle cx="9" cy="20" r="1.500" />
+            <circle cx="17" cy="20" r="1.500" />
+          </svg>
+          <span id="badge" hidden></span>
+        </button>
+        <button id="cancelEdit" type="button" hidden>Cancel</button>
+        <button id="add" class="primary" type="button">Add</button>
+      </div>
+    </div>
+  </div>
+
+  <dialog id="cart">
+    <div class="row between"><b id="cartTitle">Cart</b><button id="cartClose" type="button">Close</button></div>
+    <ul id="cartList"></ul>
+    <p id="cartStatus" role="status"></p>
+    <button id="publish" class="primary" type="button">Publish</button>
+  </dialog>
+
+  <dialog id="settings">
+    <b>Settings</b>
+    <label for="token">Token</label>
+    <input id="token" type="password" placeholder="github_pat_..." autocomplete="off">
+    <label for="owner">Owner</label><input id="owner" type="text">
+    <label for="repo">Repository</label><input id="repo" type="text">
+    <label for="branch">Branch</label><input id="branch" type="text">
+    <label class="row"><input id="remember" type="checkbox" checked> Remember on this device</label>
+    <p id="setMsg" class="muted"></p>
+    <div class="row between">
+      <button id="logout" type="button">Logout</button>
+      <span class="row"><button id="close" type="button">Close</button><button id="save" class="primary"
+          type="button">Save</button></span>
+    </div>
+  </dialog>
+
+  <script>
+    "use strict";
+    const $ = id => document.getElementById(id);
+    const DEFAULTS = { token: "", owner: "SurajChaurasia84", repo: "Image-Prompts-Dt", branch: "main" };
+    const CFG_KEY = "tpAdminCfg";
+    const MAX_SIDE = 1600;
+
+    let cfg = { ...DEFAULTS };
+    let original = null;     // File chosen by user
+    let compressed = null;   // Blob, only when smaller than original
+    let job = Promise.resolve();
+    let jobNo = 0;
+    let items = [];          // existing prompts.json
+    let categories = new Set(["Trending"]);
+    let selected = [];       // selection order; first = main
+    let idEdited = false;
+    let busy = false;
+    let cart = [];           // added entries waiting to be published
+    let editKey = null;      // cart entry currently open in the form
+    let thumbs = [];
+
+    function status(msg, type = "") {
+      for (const id of ["status", "cartStatus"]) { $(id).textContent = msg; $(id).className = type; }
+    }
+    const kb = n => n > 1048576 ? (n / 1048576).toFixed(2) + " MB" : Math.round(n / 1024) + " KB";
+
+    /* ---------- settings ---------- */
+    function loadCfg() {
+      try {
+        const saved = localStorage.getItem(CFG_KEY) || sessionStorage.getItem(CFG_KEY);
+        if (saved) cfg = { ...DEFAULTS, ...JSON.parse(saved) };
+      } catch { }
+      $("gear").classList.toggle("need", !cfg.token);
+    }
+    function storeCfg(remember) {
+      try {
+        localStorage.removeItem(CFG_KEY); sessionStorage.removeItem(CFG_KEY);
+        (remember ? localStorage : sessionStorage).setItem(CFG_KEY, JSON.stringify(cfg));
+      } catch { }
+    }
+    function openSettings() {
+      for (const k of Object.keys(DEFAULTS)) $(k).value = cfg[k];
+      $("setMsg").textContent = cfg.token ? "Token saved hai." : "Fine-grained token: sirf data repo, Contents = Read and write.";
+      $("settings").showModal();
+    }
+
+    /* ---------- GitHub API ---------- */
+    async function gh(path, { method = "GET", body, raw = false, c = cfg } = {}) {
+      const headers = { Accept: raw ? "application/vnd.github.raw+json" : "application/vnd.github+json" };
+      if (c.token) headers.Authorization = "Bearer " + c.token;
+      const res = await fetch(`https://api.github.com/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}${path}`,
+        { method, headers, cache: "no-store", body: body && JSON.stringify(body) });
+      if (!res.ok) {
+        let detail = "";
+        try { detail = (await res.json()).message; } catch { }
+        const hint = { 401: "Token galat ya expire ho gaya hai.", 403: "Permission nahi hai ya rate limit lag gayi.", 404: "Repo/branch/file nahi mila, ya token ko access nahi." }[res.status] || "";
+        const err = new Error(`GitHub ${res.status}: ${hint} ${detail}`.trim());
+        err.status = res.status;
+        throw err;
+      }
+      return raw ? res.text() : res.json();
+    }
+    const readJson = async (file, ref) => JSON.parse((await gh(`/contents/${file}?ref=${encodeURIComponent(ref)}`, { raw: true })).replace(/^﻿/, ""));
+
+    function useItems(list) {
+      if (!Array.isArray(list)) throw new Error("prompts.json ek list nahi hai.");
+      items = list;
+      for (const it of list) for (const c of [it.category, ...(it.categories || [])]) if (c) categories.add(c);
+      renderChips();
+      showNextId();
+      renderCart();
+    }
+    async function refresh() {
+      try { useItems(await readJson("prompts.json", cfg.branch)); }
+      catch (e) { status("Data load nahi hua. " + e.message, "err"); }
+    }
+    const nextId = list => String(list.reduce((m, it) => Math.max(m, /^\d+$/.test(it.docId) ? +it.docId : 0), 0) + 1);
+
+    // manual IDs are kept; the rest are numbered in cart order
+    function assignIds(list, entries) {
+      const used = new Set(list.map(it => String(it.docId)));
+      for (const e of entries) {
+        if (!e.docId) continue;
+        if (used.has(e.docId)) throw new Error(`Doc ID ${e.docId} do baar hai ya repo mein pehle se hai. Cart mein Edit karke badlein.`);
+        used.add(e.docId);
+      }
+      let n = +nextId(list);
+      return entries.map(e => {
+        if (e.docId) return e.docId;
+        while (used.has(String(n))) n++;
+        used.add(String(n));
+        return String(n);
+      });
+    }
+    function showNextId() {
+      if (!idEdited) {
+        const entries = editKey ? cart : [...cart, { key: "new", docId: "" }];
+        const i = entries.findIndex(e => e.key === (editKey || "new"));
+        try { $("docId").value = assignIds(items, entries)[i] || ""; } catch { $("docId").value = ""; }
+      }
+      updateUrl();
+    }
+
+    /* ---------- image ---------- */
+    const extOf = blob => ({ "image/jpeg": "jpeg", "image/png": "png", "image/webp": "webp" })[blob.type];
+    const outputBlob = () => $("compress").checked && compressed ? compressed : original;
+    const rawUrl = name => `https://raw.githubusercontent.com/${cfg.owner}/${cfg.repo}/${cfg.branch}/images/${name}`;
+
+    function updateUrl() {
+      const id = $("docId").value.trim(), out = outputBlob();
+      $("url").value = id && out ? rawUrl(`${id}.${extOf(out)}`) : "";
+    }
+    function setSrc(img, blob) {
+      if (img.src) URL.revokeObjectURL(img.src);
+      if (blob) img.src = URL.createObjectURL(blob); else img.removeAttribute("src");
+    }
+    async function setImage(file) {
+      if (!file || busy) return;
+      if (!extOf(file)) return status("Sirf JPG, PNG ya WebP image chalegi.", "err");
+      // Copy into memory right away: the picked file can become unreadable later
+      // (moved, changed, cloud gallery permission expired).
+      try { file = new Blob([await file.arrayBuffer()], { type: file.type }); }
+      catch { return status("Image file padhi nahi ja saki. Image dobara select karein (ho sake to pehle phone mein download karke).", "err"); }
+      const probe = new Image();
+      setSrc(probe, file);
+      try { await probe.decode(); } catch { return status("Ye image khul nahi rahi.", "err"); }
+      finally { URL.revokeObjectURL(probe.src); }
+      original = file; compressed = null;
+      setSrc($("before"), file);
+      $("drop").hidden = true; $("preview").hidden = false;
+      status("");
+      renderCompression();
+      saveDraft();
+    }
+    async function compressImage(file, q) {
+      const img = new Image();
+      setSrc(img, file);
+      try { await img.decode(); } finally { URL.revokeObjectURL(img.src); }
+      const scale = Math.min(1, MAX_SIDE / Math.max(img.naturalWidth, img.naturalHeight));
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.round(img.naturalWidth * scale);
+      canvas.height = Math.round(img.naturalHeight * scale);
+      const ctx = canvas.getContext("2d");
+      ctx.imageSmoothingQuality = "high";
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+      const encode = type => new Promise(r => canvas.toBlob(r, type, q));
+      let blob = await encode("image/webp");
+      if (!blob || blob.type !== "image/webp") {   // e.g. Safari
+        ctx.globalCompositeOperation = "destination-over";
+        ctx.fillStyle = "#fff";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        blob = await encode("image/jpeg");
+      }
+      if (!blob) throw new Error("Compression fail ho gaya.");
+      return blob;
+    }
+    function renderCompression() {
+      const on = $("compress").checked, file = original, no = ++jobNo;
+      compressed = null;
+      $("qualityBox").hidden = !on;
+      $("qv").textContent = $("quality").value + "%";
+      $("after").hidden = $("cmpUi").hidden = true;
+      $("before").style.clipPath = "";
+      if (!file) return updateUrl();
+      $("info").textContent = on ? "Compress ho raha hai..." : "Size: " + kb(file.size);
+      updateUrl();
+      if (!on) { job = Promise.resolve(); return; }
+      job = compressImage(file, $("quality").value / 100).then(blob => {
+        if (no !== jobNo) return;
+        if (blob.size >= file.size) {
+          $("info").textContent = `Original (${kb(file.size)}) pehle se chhoti hai, wahi upload hogi.`;
+        } else {
+          compressed = blob;
+          setSrc($("after"), blob);
+          $("after").hidden = $("cmpUi").hidden = false;
+          moveSlider();
+          $("info").textContent = `${kb(file.size)} → ${kb(blob.size)} (${Math.round(100 - blob.size * 100 / file.size)}% kam)`;
+        }
+        updateUrl();
+      }).catch(e => { if (no === jobNo) { $("info").textContent = ""; status(e.message, "err"); } });
+    }
+    function moveSlider() {
+      const v = +$("cmp").value;
+      $("line").style.left = v + "%";
+      // left of the line = original, right = compressed
+      $("after").style.clipPath = `inset(0 0 0 ${v}%)`;
+      $("before").style.clipPath = `inset(0 ${100 - v}% 0 0)`;
+    }
+
+    /* ---------- categories ---------- */
+    function renderChips() {
+      $("chips").replaceChildren(...[...categories].sort().map(name => {
+        const b = document.createElement("button");
+        const i = selected.indexOf(name);
+        b.type = "button";
+        b.className = "chip" + (i >= 0 ? " on" : "");
+        b.setAttribute("aria-pressed", i >= 0);
+        b.textContent = i === 0 && selected.length > 1 ? "★ " + name : name;
+        b.onclick = () => {
+          selected = i >= 0 ? selected.filter(c => c !== name) : [...selected, name];
+          renderChips(); saveDraft();
+        };
+        return b;
+      }));
+    }
+    function addCategory() {
+      const typed = $("newCat").value.trim();
+      if (!typed) return;
+      const name = [...categories].find(c => c.toLowerCase() === typed.toLowerCase()) || typed;
+      categories.add(name);
+      if (!selected.includes(name)) selected.push(name);
+      $("newCat").value = "";
+      renderChips(); saveDraft();
+    }
+
+    /* ---------- draft (IndexedDB) ---------- */
+    function db(mode, action) {
+      return new Promise((resolve, reject) => {
+        const open = indexedDB.open("tpAdmin", 1);
+        open.onupgradeneeded = () => open.result.createObjectStore("draft");
+        open.onerror = () => reject(open.error);
+        open.onsuccess = () => {
+          const tx = open.result.transaction("draft", mode);
+          const req = action(tx.objectStore("draft"));
+          tx.oncomplete = () => { open.result.close(); resolve(req.result); };
+          tx.onerror = tx.onabort = () => { open.result.close(); reject(tx.error); };
+        };
+      });
+    }
+    let draftTimer;
+    function saveDraft() {
+      clearTimeout(draftTimer);
+      draftTimer = setTimeout(() => db("readwrite", s => s.put({
+        file: original, title: $("title").value, prompt: $("prompt").value, selected,
+        compress: $("compress").checked, quality: $("quality").value,
+        docId: idEdited ? $("docId").value : "", editKey
+      }, "current")).catch(() => { }), 400);
+    }
+    async function loadDraft() {
+      let d;
+      try {
+        cart = await db("readonly", s => s.get("cart")) || [];
+        d = await db("readonly", s => s.get("current"));
+      } catch { }
+      for (const e of cart) e.categories.forEach(c => categories.add(c));
+      renderChips();
+      renderCart();
+      if (!d) return;
+      setEditing(cart.some(e => e.key === d.editKey) ? d.editKey : null);
+      $("title").value = d.title; $("prompt").value = d.prompt;
+      $("compress").checked = d.compress; $("quality").value = d.quality;
+      selected = d.selected; selected.forEach(c => categories.add(c));
+      if (d.docId) { idEdited = true; $("docId").value = d.docId; }
+      renderChips();
+      if (d.file) await setImage(d.file);
+    }
+    function resetForm() {
+      clearTimeout(draftTimer);
+      jobNo++;
+      original = compressed = null; selected = []; idEdited = false;
+      $("title").value = $("prompt").value = $("file").value = "";
+      setSrc($("before"), null); setSrc($("after"), null);
+      $("preview").hidden = true; $("drop").hidden = false;
+      setEditing(null);
+      renderChips(); showNextId();
+      db("readwrite", s => s.delete("current")).catch(() => { });
+    }
+
+    /* ---------- cart ---------- */
+    const saveCart = next => db("readwrite", s => s.put(next, "cart"));
+    function lock(on) {
+      busy = on;
+      for (const id of ["form", "add", "gear", "cancelEdit", "cartBtn", "cartClose", "publish"]) $(id).disabled = on;
+      for (const b of $("cartList").querySelectorAll("button")) b.disabled = on;
+      if (!on) $("publish").disabled = !cart.length;
+    }
+    function setEditing(key) {
+      editKey = key;
+      $("add").textContent = key ? "Update" : "Add";
+      $("cancelEdit").hidden = !key;
+    }
+    function renderCart() {
+      $("badge").hidden = !cart.length;
+      $("badge").textContent = cart.length;
+      $("cartTitle").textContent = `Cart (${cart.length})`;
+      $("publish").textContent = cart.length ? `Publish ${cart.length}` : "Publish";
+      $("publish").disabled = busy || !cart.length;
+      thumbs.forEach(URL.revokeObjectURL);
+      thumbs = [];
+      let ids = [];
+      try { ids = assignIds(items, cart); } catch { }
+      const el = (tag, text, cls) => Object.assign(document.createElement(tag), { textContent: text, className: cls || "" });
+      $("cartList").replaceChildren(...cart.map((e, i) => {
+        const li = el("li", ""), img = el("img", ""), meta = el("div", "", "meta");
+        thumbs.push(img.src = URL.createObjectURL(e.image));
+        img.alt = "";
+        const edit = el("button", "Edit"), remove = el("button", "Remove");
+        edit.type = remove.type = "button";
+        edit.disabled = remove.disabled = busy;
+        edit.onclick = () => editEntry(e.key);
+        remove.onclick = () => removeEntry(e.key);
+        meta.append(el("b", e.title || e.prompt, "name"),
+          el("small", `ID ${ids[i] || e.docId} · ${e.categories.join(", ")} · ${kb(e.image.size)}`, "name"), edit, remove);
+        li.append(img, meta);
+        return li;
+      }));
+      if (!cart.length) $("cartList").append(el("li", "Cart Empty"));
+    }
+    async function addToCart() {
+      if (busy) return;
+      addCategory();
+      const entry = {
+        key: editKey || `${Date.now()}-${Math.random()}`,
+        title: $("title").value.trim(),
+        prompt: $("prompt").value.trim(),
+        categories: [...selected],
+        docId: idEdited ? $("docId").value.trim() : "",
+        compress: $("compress").checked,
+        quality: $("quality").value,
+        file: original
+      };
+      if (!original) return status("Image select karein.", "err");
+      if (!entry.prompt) { $("prompt").focus(); return status("Prompt zaroori hai.", "err"); }
+      if (!entry.categories.length) return status("Kam se kam ek category chunein.", "err");
+      if (entry.docId && !/^[\w-]+$/.test(entry.docId)) return status("Doc ID mein sirf letters, numbers, - aur _ chalenge.", "err");
+
+      lock(true);
+      try {
+        await job;
+        entry.image = outputBlob();
+        const next = editKey ? cart.map(e => e.key === editKey ? entry : e) : [...cart, entry];
+        assignIds(items, next);   // throws on duplicate manual ID
+        await saveCart(next);     // form is cleared only after the cart is stored
+        const wasEdit = !!editKey;
+        cart = next;
+        resetForm();
+        renderCart();
+        status(wasEdit ? "Cart entry update ho gayi." : `Cart mein add ho gaya (${cart.length}).`, "ok");
+        scrollTo(0, 0);
+      } catch (e) {
+        status("Add nahi hua. " + e.message, "err");
+      } finally {
+        lock(false);
+      }
+    }
+    async function editEntry(key) {
+      const e = cart.find(x => x.key === key);
+      const unsaved = editKey !== key && (original || $("prompt").value.trim() || $("title").value.trim());
+      if (unsaved && !confirm("Form mein jo bhara hai aur add/update nahi kiya, wo hat jayega. Aage badhein?")) return;
+      $("cart").close();
+      resetForm();
+      setEditing(key);
+      $("title").value = e.title; $("prompt").value = e.prompt;
+      $("compress").checked = e.compress; $("quality").value = e.quality;
+      selected = [...e.categories];
+      idEdited = !!e.docId;
+      $("docId").value = e.docId;
+      renderChips();
+      showNextId();
+      await setImage(e.file);
+      scrollTo(0, 0);
+    }
+    async function removeEntry(key) {
+      if (!confirm("Ye entry cart se hata dein?")) return;
+      const next = cart.filter(e => e.key !== key);
+      try { await saveCart(next); } catch (e) { return status(e.message, "err"); }
+      cart = next;
+      if (editKey === key) resetForm();
+      renderCart();
+      showNextId();
+    }
+
+    /* ---------- publish: all images + prompts.json + version.json in one commit ---------- */
+    const toBase64 = blob => new Promise((resolve, reject) => {
+      const r = new FileReader();
+      r.onload = () => resolve(r.result.split(",")[1]);
+      r.onerror = () => reject(r.error);
+      r.readAsDataURL(blob);
+    });
+
+    async function commitAll(c, entries, imageShas) {
+      const branch = c.branch.split("/").map(encodeURIComponent).join("/");
+      const head = (await gh(`/git/ref/heads/${branch}`, { c })).object.sha;
+      const baseTree = (await gh(`/git/commits/${head}`, { c })).tree.sha;
+      const [list, version, tree] = await Promise.all([
+        readJson("prompts.json", head), readJson("version.json", head),
+        gh(`/git/trees/${baseTree}?recursive=1`, { c })
+      ]);
+      if (!Array.isArray(list)) throw new Error("prompts.json ek list nahi hai.");
+      if (!Number.isInteger(version.version)) throw new Error("version.json mein 'version' number nahi hai.");
+
+      const ids = assignIds(list, entries);
+      const paths = new Set(tree.tree.map(t => t.path));
+      const files = entries.map((e, i) => {
+        // never overwrite an existing image (the app caches images by URL)
+        let name = `${ids[i]}.${extOf(e.image)}`;
+        if (paths.has("images/" + name)) name = `${ids[i]}-${Date.now()}.${extOf(e.image)}`;
+        const item = { docId: ids[i], title: e.title, category: e.categories[0] };
+        if (e.categories.length > 1) item.categories = e.categories;
+        item.imageUrl = rawUrl(name);
+        item.prompt = e.prompt;
+        list.push(item);
+        return { path: "images/" + name, mode: "100644", type: "blob", sha: imageShas[i] };
+      });
+      version.version += 1;
+
+      const newTree = await gh("/git/trees", {
+        c, method: "POST", body: {
+          base_tree: baseTree, tree: [
+            ...files,
+            { path: "prompts.json", mode: "100644", type: "blob", content: JSON.stringify(list, null, 2) },
+            { path: "version.json", mode: "100644", type: "blob", content: JSON.stringify(version, null, 2) }
+          ]
+        }
+      });
+      const commit = await gh("/git/commits", {
+        c, method: "POST",
+        body: { message: `bump to version ${version.version}`, tree: newTree.sha, parents: [head] }
+      });
+      try {
+        await gh(`/git/refs/heads/${branch}`, { c, method: "PATCH", body: { sha: commit.sha, force: false } });
+      } catch (err) {
+        if (err.status === 422) throw err;
+        // the reply may have been lost after GitHub applied it; check before reporting failure
+        let now;
+        try { now = (await gh(`/git/ref/heads/${branch}`, { c })).object.sha; }
+        catch { throw new Error("Pata nahi chala ki publish hua ya nahi. Dobara Publish se pehle repo ke commits check karein."); }
+        if (now !== commit.sha) throw err;
+      }
+      return { list, version: version.version };
+    }
+
+    async function publish() {
+      if (busy || !cart.length) return;
+      if (!cfg.token) { $("cart").close(); openSettings(); return status("Pehle settings mein token daalein.", "err"); }
+      const note = editKey ? "\nDhyan dein: jo entry abhi edit ho rahi hai uske bina-Update wale badlav shamil nahi honge." : "";
+      if (!confirm(`${cart.length} prompt publish karein?\n${cfg.owner}/${cfg.repo} (${cfg.branch})${note}`)) return;
+
+      const entries = [...cart], c = { ...cfg };
+      lock(true);
+      try {
+        status("Check ho raha hai...");
+        assignIds(await readJson("prompts.json", c.branch), entries);  // fail before uploading
+        const shas = [];
+        for (const [i, e] of entries.entries()) {
+          status(`Image upload ${i + 1}/${entries.length}...`);
+          shas.push((await gh("/git/blobs", { c, method: "POST", body: { content: await toBase64(e.image), encoding: "base64" } })).sha);
+        }
+        status("Commit ho raha hai...");
+        let result;
+        for (let attempt = 1; ; attempt++) {
+          try { result = await commitAll(c, entries, shas); break; }
+          catch (e) { if (e.status !== 422 || attempt >= 3) throw e; }  // branch moved meanwhile
+        }
+        cart = [];
+        let cleared = true;
+        try { await saveCart(cart); } catch { cleared = false; }
+        if (editKey) resetForm();
+        useItems(result.list);
+        status(`${entries.length} prompt publish ho gaye. bump to version ${result.version}` +
+          (cleared ? "" : " (Cart storage saaf nahi hua; reload ke baad dikhe to dobara publish na karein.)"), "ok");
+      } catch (e) {
+        status(e.message + " (Cart safe hai.)", "err");
+      } finally {
+        lock(false);
+      }
+    }
+
+    /* ---------- events ---------- */
+    $("gear").onclick = openSettings;
+    $("close").onclick = () => $("settings").close();
+    $("save").onclick = () => {
+      for (const k of Object.keys(DEFAULTS)) cfg[k] = $(k).value.trim() || DEFAULTS[k];
+      storeCfg($("remember").checked);
+      $("gear").classList.toggle("need", !cfg.token);
+      $("settings").close();
+      status("Settings save ho gayi.", "ok");
+      categories = new Set(["Trending", ...selected]);
+      refresh();
+    };
+    $("logout").onclick = () => {
+      cfg.token = "";
+      try { localStorage.removeItem(CFG_KEY); sessionStorage.removeItem(CFG_KEY); } catch { }
+      $("token").value = "";
+      $("gear").classList.add("need");
+      $("setMsg").textContent = "Token is device se mita diya gaya.";
+    };
+    $("drop").onclick = $("change").onclick = () => $("file").click();
+    $("drop").onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); $("file").click(); } };
+    $("file").onchange = () => { setImage($("file").files[0]); $("file").value = ""; };
+    addEventListener("dragover", e => { e.preventDefault(); $("drop").classList.add("over"); });
+    addEventListener("dragleave", e => { if (!e.relatedTarget) $("drop").classList.remove("over"); });
+    addEventListener("drop", e => {
+      e.preventDefault();
+      $("drop").classList.remove("over");
+      if (!$("settings").open && !$("cart").open) setImage(e.dataTransfer.files[0]);
+    });
+    $("compress").onchange = () => { renderCompression(); saveDraft(); };
+    $("quality").oninput = () => { $("qv").textContent = $("quality").value + "%"; };
+    $("quality").onchange = () => { renderCompression(); saveDraft(); };
+    $("cmp").oninput = moveSlider;
+    $("paste").onclick = async () => {
+      try {
+        const text = await navigator.clipboard.readText();
+        if (!text) return status("Clipboard khali hai.", "err");
+        $("prompt").value = text;
+        status(""); saveDraft();
+      } catch {
+        $("prompt").focus();
+        status("Browser ne clipboard access nahi diya. Long-press ya Ctrl+V se paste karein.", "err");
+      }
+    };
+    $("addCat").onclick = addCategory;
+    $("newCat").onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); addCategory(); } };
+    $("title").oninput = $("prompt").oninput = saveDraft;
+    $("docId").oninput = () => {
+      idEdited = $("docId").value.trim() !== "";
+      updateUrl(); saveDraft();
+    };
+    $("docId").onchange = showNextId;
+    $("add").onclick = addToCart;
+    $("publish").onclick = publish;
+    $("cartBtn").onclick = () => { status(""); renderCart(); $("cart").showModal(); };
+    $("cartClose").onclick = () => $("cart").close();
+    $("cart").oncancel = e => { if (busy) e.preventDefault(); };
+    $("cancelEdit").onclick = () => { resetForm(); status(""); };
+    addEventListener("beforeunload", e => { if (busy) e.preventDefault(); });
+
+    loadCfg();
+    renderChips();
+    loadDraft().then(refresh);
+  </script>
+</body>
+
+</html>

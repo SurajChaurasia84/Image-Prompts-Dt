@@ -488,5 +488,40 @@
     "category": "Outdoor",
     "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/70.jpeg",
     "prompt": "Create an ultra-photorealistic, spontaneous street photograph captured from a slightly elevated angle on an outdoor staircase. A beautiful young South Asian woman pauses on a sunlit sidewalk while adjusting the strap of her black backpack, looking up towards the camera with a naturally charming, half-smiling expression. Long dark wavy hair, wearing a pastel pink kurti with a floral patterned sheer dupatta draped across one shoulder and a white beaded pearl necklace. Soft natural dappled sunlight through tree leaves, realistic urban street background, 4K DSLR quality."
+  },
+  {
+    "docId": "71",
+    "title": "Stylish Men Rooftop Portrait",
+    "category": "Stylish",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/71.jpeg",
+    "prompt": "Use my uploaded photo as the only face and identity reference. Recreate the reference image as closely as possible: a young man standing behind a white balcony railing, looking down while adjusting his wristwatch. Wear a light-blue open- collar shirt with rolled-up sleeves, loose white trousers, black sunglasses, a wristwatch and bracelet. Preserve my exact facial features, hairstyle, skin tone and identity, Maintain a healthy, fit, natural body with realistic proportions (not skinny). Background: elegant wauffand-light-blue balcony, large blue-tinted window, white balustrade and black vintage wall lantern. Soft natural davlightt, cool blue color grading, photorealistic DSLR quality, realistic details."
+  },
+  {
+    "docId": "72",
+    "title": "Asthetic Collage",
+    "category": "Collage",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/72.webp",
+    "prompt": "Waist-up mixed-media portrait of a young South Asian woman wearing a peach linen saree and dark blouse, with long wavy hair, a bindi, pendant, oxidized jhumka earrings, and dark bangles. The central figure is in warm color, set against a seamless collage of seven overlapping black-and-white portraits of the same woman. Include a soft white-blossom branch in the top-left corner. Cinematic, slightly vintage aesthetic.Use case: Editorial art, gallery print, and social-post visuals. No UI or text."
+  },
+  {
+    "docId": "73",
+    "title": "Cute Couple Selfie",
+    "category": "Couple",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/73.webp",
+    "prompt": "{\"subject\":\"A young Indian couple in a tilted selfie. The man is a young Indian man in his early 20s with long wavy black hair, thick eyebrows, brown eyes, a thick moustache and a trimmed beard, and warm medium skin tone. The woman is a young Indian woman with long dark brown hair, deep brown almond eyes, a bright smile, soft sculpted features, a small bindi, and warm medium skin tone.\",\"clothing\":\"The woman wears a red traditional outfit with gold embroidery and thin gold bangles. The man wears a pink button-down shirt and black sunglasses.\",\"pose\":\"A playful tilted couple selfie, the woman flashing a peace sign with her hand, both smiling at the camera.\",\"environment\":\"Outdoors against a white textured wall with bright pink and white bougainvillea flowers and green leaves around them.\",\"photography\":\"Photorealistic tilted selfie photography, sharp detail, bright natural daylight, vertical framing.\",\"visual_style\":\"Fresh cinematic couple selfie, vivid flower colours, realistic skin texture, high detail.\",\"negative_prompt\":\"blurry, distorted face, extra fingers, cartoon, painting, illustration, deformed hands, bad anatomy, low quality, watermark, text\"}"
+  },
+  {
+    "docId": "74",
+    "title": "Sunset",
+    "category": "Portrait",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/74.jpeg",
+    "prompt": "A cinematic, photorealistic portrait of a young man with curly hair and a short beard, wearing stylish black sunglasses, a textured beige corduroy shirt with the sleeves casually rolled up, dark pants, and a black smartwatch. He is shown in a thoughtful pose, standing in side profile with his head slightly bowed and one hank naer his face, as if adjusting his glasses or lost in thought. The scene is set during golden hour with a glowing sun in the warm oratosky, soft misty mauntae layers in the distance, andnatural grals and a lake highting with golden backliging ia soff abodex anid hae glacie sieth, Iharm shallow depnib, andildo goody, soef paspde man in a verticar portrait composition (4:5) using a telephoto lens around 85mm, f/2.8, ISO 100, and I/500s, the image features a clean, minimal composition, ath seeith gaee opawey othe sire, and smooth, creamy bokeh.., shek.gfbind, highoing a peaceful and introspective mood, ultra detailed, photorealistic,premium editorial photography.Face same as reference image. Ratio 4:5"
+  },
+  {
+    "docId": "75",
+    "title": "Snowy Men Portrait",
+    "category": "Snow",
+    "imageUrl": "https://raw.githubusercontent.com/SurajChaurasia84/Image-Prompts-Dt/main/images/75.webp",
+    "prompt": "Use my uploaded photo as the only identity reference. Preserve my exact facial identity, face shape, skin tone, hairstyle, and natural body proportions without beautification or facial changes. Create a photorealistic cinematic winter portrait of me standing in a snowy outdoor setting. I am looking slightly to the side with a calm expression, wearing black rectangular sunglasses, a light-grey textured hoodie, a dark olive-grey finely striped T-shirt, white pants, and black fingerless gloves. Add a thin silver chain around my neck. One hand is in my pocket while the other holds a snowball near my chest. Add realistic snowflakes falling in the air and snowresting naturally on my hair and clothes. Background: snow-cowered tree branches, softly blurred, cool winter tones, natural soft lighting,DSLR photography, realistic textures, sharp subject, subtle depth of field.Face same as reference image. Ratio 4:5"
   }
 ]
