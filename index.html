@@ -68,7 +68,7 @@
     }
 
     main {
-      padding-bottom: 90px
+      padding-bottom: calc(130px + env(safe-area-inset-bottom))
     }
 
     button,
@@ -303,17 +303,17 @@
       font-size: 13px
     }
 
-    #bar {
+    .bar {
       position: fixed;
       left: 0;
       right: 0;
       bottom: 0;
       background: var(--bg);
       border-top: 1px solid var(--line);
-      padding: 10px 16px
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom))
     }
 
-    #bar>div {
+    .bar>div {
       max-width: 588px;
       margin: 0 auto
     }
@@ -360,16 +360,20 @@
       padding: 12px
     }
 
-    #cart {
-      max-height: calc(100% - 24px)
+    #cartClose {
+      width: 38px;
+      height: 38px;
+      padding: 0;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      flex: none
     }
 
     #cartList {
       list-style: none;
       margin: 12px 0;
-      padding: 0;
-      max-height: 55vh;
-      overflow: auto
+      padding: 0
     }
 
     #cartList li {
@@ -380,6 +384,15 @@
       border-radius: 10px;
       padding: 8px;
       margin-bottom: 8px
+    }
+
+    #cartList li.empty {
+      display: block;
+      background: transparent;
+      border: 0;
+      text-align: center;
+      color: var(--muted);
+      padding: 40px 16px
     }
 
     #cartList img {
@@ -424,11 +437,6 @@
       display: none
     }
 
-    #cartStatus {
-      overflow-wrap: anywhere;
-      font-size: 13px
-    }
-
     .err {
       color: var(--err)
     }
@@ -453,7 +461,7 @@
 </head>
 
 <body>
-  <header>
+  <header id="mainHeader">
     <h1>Top Prompt Admin</h1>
     <button id="gear" type="button" aria-label="Settings" title="Settings">
       <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
@@ -520,9 +528,22 @@
       <label for="url">Image URL <small>(auto)</small></label>
       <input id="url" type="text" readonly>
     </fieldset>
+
+    <section id="cart" hidden>
+      <div class="row" style="gap:12px;margin-bottom:14px">
+        <button id="cartClose" type="button" aria-label="Back" title="Back">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 18l-6-6 6-6" />
+          </svg>
+        </button>
+        <b id="cartTitle" style="font-size:18px">Cart</b>
+      </div>
+      <ul id="cartList"></ul>
+    </section>
   </main>
 
-  <div id="bar">
+  <div id="bar" class="bar">
     <div>
       <p id="status" role="status"></p>
       <div class="row">
@@ -541,12 +562,12 @@
     </div>
   </div>
 
-  <dialog id="cart">
-    <div class="row between"><b id="cartTitle">Cart</b><button id="cartClose" type="button">Close</button></div>
-    <ul id="cartList"></ul>
-    <p id="cartStatus" role="status"></p>
-    <button id="publish" class="primary" type="button">Publish</button>
-  </dialog>
+  <div id="cartBar" class="bar" hidden>
+    <div>
+      <p id="cartStatus" role="status"></p>
+      <button id="publish" class="primary" type="button">Publish</button>
+    </div>
+  </div>
 
   <dialog id="settings">
     <b>Settings</b>
@@ -606,6 +627,11 @@
     }
     function openSettings() {
       for (const k of Object.keys(DEFAULTS)) $(k).value = cfg[k];
+      let remember = true;
+      try {
+        if (!localStorage.getItem(CFG_KEY) && sessionStorage.getItem(CFG_KEY)) remember = false;
+      } catch { }
+      $("remember").checked = remember;
       $("setMsg").textContent = cfg.token ? "Token saved hai." : "Fine-grained token: sirf data repo, Contents = Read and write.";
       $("settings").showModal();
     }
@@ -870,7 +896,7 @@
         li.append(img, meta);
         return li;
       }));
-      if (!cart.length) $("cartList").append(el("li", "Cart Empty"));
+      if (!cart.length) $("cartList").append(el("li", "Cart Empty", "empty"));
     }
     async function addToCart() {
       if (busy) return;
@@ -909,11 +935,30 @@
         lock(false);
       }
     }
+    function openCart() {
+      status("");
+      renderCart();
+      $("mainHeader").hidden = true;
+      $("form").hidden = true;
+      $("bar").hidden = true;
+      $("cart").hidden = false;
+      $("cartBar").hidden = false;
+      scrollTo(0, 0);
+    }
+    function closeCart() {
+      if (busy) return;
+      $("cart").hidden = true;
+      $("cartBar").hidden = true;
+      $("mainHeader").hidden = false;
+      $("form").hidden = false;
+      $("bar").hidden = false;
+      scrollTo(0, 0);
+    }
     async function editEntry(key) {
       const e = cart.find(x => x.key === key);
       const unsaved = editKey !== key && (original || $("prompt").value.trim() || $("title").value.trim());
       if (unsaved && !confirm("Form mein jo bhara hai aur add/update nahi kiya, wo hat jayega. Aage badhein?")) return;
-      $("cart").close();
+      closeCart();
       resetForm();
       setEditing(key);
       $("title").value = e.title; $("prompt").value = e.prompt;
@@ -998,7 +1043,7 @@
 
     async function publish() {
       if (busy || !cart.length) return;
-      if (!cfg.token) { $("cart").close(); openSettings(); return status("Pehle settings mein token daalein.", "err"); }
+      if (!cfg.token) { closeCart(); openSettings(); return status("Pehle settings mein token daalein.", "err"); }
       const note = editKey ? "\nDhyan dein: jo entry abhi edit ho rahi hai uske bina-Update wale badlav shamil nahi honge." : "";
       if (!confirm(`${cart.length} prompt publish karein?\n${cfg.owner}/${cfg.repo} (${cfg.branch})${note}`)) return;
 
@@ -1059,7 +1104,7 @@
     addEventListener("drop", e => {
       e.preventDefault();
       $("drop").classList.remove("over");
-      if (!$("settings").open && !$("cart").open) setImage(e.dataTransfer.files[0]);
+      if (!$("settings").open && $("cart").hidden) setImage(e.dataTransfer.files[0]);
     });
     $("compress").onchange = () => { renderCompression(); saveDraft(); };
     $("quality").oninput = () => { $("qv").textContent = $("quality").value + "%"; };
@@ -1086,9 +1131,8 @@
     $("docId").onchange = showNextId;
     $("add").onclick = addToCart;
     $("publish").onclick = publish;
-    $("cartBtn").onclick = () => { status(""); renderCart(); $("cart").showModal(); };
-    $("cartClose").onclick = () => $("cart").close();
-    $("cart").oncancel = e => { if (busy) e.preventDefault(); };
+    $("cartBtn").onclick = openCart;
+    $("cartClose").onclick = closeCart;
     $("cancelEdit").onclick = () => { resetForm(); status(""); };
     addEventListener("beforeunload", e => { if (busy) e.preventDefault(); });
 
